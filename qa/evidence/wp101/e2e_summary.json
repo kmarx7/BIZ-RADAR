@@ -1,0 +1,14 @@
+{
+  "stats": {
+    "startTime": "2026-12-28T15:59:49.278Z",
+    "duration": 22946.035,
+    "expected": 9,
+    "skipped": 3,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "scope": "12 local-browser cases; three real Auth cases skipped because runtime and fixture are absent",
+  "source": "npm run test:e2e",
+  "traceSaved": false,
+  "credentialsSaved": false
+}

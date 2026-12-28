@@ -3,13 +3,17 @@ import json,hashlib,re,os
 from openpyxl import load_workbook
 p=Path(__file__).resolve().parents[1]
 os.chdir(p)
-files=[x for x in p.rglob("*") if x.is_file()]
+excluded={".git","node_modules",".next",".tools",".cache","__pycache__","artifacts","playwright-report","test-results"}
+files=[]
+for root,dirs,names in os.walk(p):
+ dirs[:]=[d for d in dirs if d not in excluded]
+ files.extend(Path(root)/name for name in names)
 sources=json.loads(Path("data/manifests/sources.json").read_text())
 assert len(sources)==4
 for s in sources:
  f=p/s['path']; assert f.stat().st_size==s['bytes'] and hashlib.sha256(f.read_bytes()).hexdigest()==s['sha256'],s
 print("PASS 원본 파일 4개: 크기 및 SHA-256 일치")
-md=list(p.rglob("*.md")); links=[]
+md=[x for x in files if x.suffix==".md"]; links=[]
 for f in md:
  for link in re.findall(r'\]\(([^)]+)\)',f.read_text()):
   if '://' in link or link.startswith('#'):continue

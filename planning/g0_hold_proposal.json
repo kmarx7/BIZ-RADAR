@@ -2,10 +2,10 @@
   "id": "WP-000-G0-REVIEW",
   "date": "2026-12-29",
   "baseline_commit": "ddda09ac04476a44f40409aa4a6d6496ddee0158",
-  "status": "PROPOSED_AWAITING_USER_RESPONSE",
-  "approved": false,
-  "approver": null,
-  "approved_at": null,
+  "status": "APPROVED_HOLD_WP101_ONLY",
+  "approved": true,
+  "approver": "user",
+  "approved_at": "2026-12-29",
   "requested_scope": "WP-101 local auth and authorization only; no data publication or external service setup",
   "not_approved": [
     "Phase 1 blanket completion",
@@ -1686,5 +1686,6 @@
     "rules_complete": false,
     "issues_remain_open": true
   },
-  "release_conditions": "Evidence-backed individual review and explicit scoped release; no automatic expiry or count matching."
+  "release_conditions": "Evidence-backed individual review and explicit scoped release; no automatic expiry or count matching.",
+  "approval_scope": "Hold all existing unresolved source candidates unpublished; implement WP-101 locally only. No data-review resolution or release."
 }

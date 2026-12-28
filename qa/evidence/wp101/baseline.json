@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-29",
+  "commit": "13c231c86fbaf2352bb577f8b224a0178348c1c9",
+  "branch": "feat/auth-foundation",
+  "initial_git_status": "clean",
+  "node": "22.22.3",
+  "npm": "10.9.8",
+  "container_runtime": null,
+  "postgres_executable": null,
+  "data_hashes": {
+    "data/manifests/reconciliation.json": "80d8545b3ec3b9ea01efb182d83131a39d4eae66c494eeb11758a69cc10eeeca",
+    "data/manifests/sources.json": "a345711041f2e4edf25fa657f9b32c7897dd1305b673ea72d483e6386a4314d7",
+    "data/raw/2027_startup_support_notice.pdf": "beb60a677359235aee4be66d58179fabf88933a8191dc035e73b42fd6c29b54b",
+    "data/raw/2027_startup_support_overview.xlsx": "463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656",
+    "data/rejected/issues.jsonl": "18f1ad75e411874f228ba00f6077271a7a8346811fb5e486b7d376c8a0d54355",
+    "data/staging/raw_rows.jsonl": "13527d23d37465efebd2fb64d2931f63cdb7f73f2ecbaa211522319d24d12a6e",
+    "data/validated/announcements.jsonl": "e963eb0154de28a48a12f6f11b0ec85204b713f6652ae544519587f5236aa502",
+    "data/validated/programs.jsonl": "c5c7d6f8f71898ab29adb8a915d03096d177dc38069b53cafb9b588915c2fefe"
+  },
+  "source_hashes": [
+    {
+      "path": "data/raw/2027_startup_support_notice.pdf",
+      "original_filename": "2027년도_중앙부처_및_지방정부_창업지원사업_통합공고(제2026-693호_2026.12.24.).pdf",
+      "bytes": 1191276,
+      "sha256": "beb60a677359235aee4be66d58179fabf88933a8191dc035e73b42fd6c29b54b"
+    },
+    {
+      "path": "data/raw/2027_startup_support_overview.xlsx",
+      "original_filename": "2027년_중앙부처_및_지방정부_창업지원사업_통합공고_주요_내용.xlsx",
+      "bytes": 122486,
+      "sha256": "463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656"
+    },
+    {
+      "path": "reference/BIZ_RADAR_2027_사업기획서.docx",
+      "original_filename": "BIZ_RADAR_2027_사업기획서.docx",
+      "bytes": 211574,
+      "sha256": "a5e8a9ab493c2fee2cc6e87b679f3addd6398a574c595df961a7fc243a9ce3d9"
+    },
+    {
+      "path": "reference/BIZ_RADAR_UIUX_Prototype.html",
+      "original_filename": "BIZ_RADAR_UIUX_Prototype.html",
+      "bytes": 20123,
+      "sha256": "0816e8e5e860939ead35b78be7e8d0df1286fa6ba57351018567bc14e471f255"
+    }
+  ],
+  "authorization": "User conditionally approved WP-101 local implementation; source data remain unpublished/on hold; no merge/deploy/system installation/external integration without approval."
+}

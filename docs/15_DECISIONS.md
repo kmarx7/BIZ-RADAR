@@ -44,3 +44,15 @@ ADR-ID / 상태 proposed, accepted, rejected, superseded; 결정일/승인자; �
 | ADR-022 | OpenAPI97 operation, 응답상세/일부 입력·query scope 미고정 | WP 시작 전 route별 strict schema 확정, 임의 요청 필드 저장금지 | API/T-036; 해당WP 진입 |
 
 롤백: 승인 전 제안은 원안/해시를 보존하고 후속 문서에서 superseded 처리한다. 승인 후 DB 변경은 WP별 비파괴 마이그레이션/이전버전 호환·복구검증을 거친다. 데이터 큐의 open 이슈는 사용자 결정 없이 resolved로 바꾸지 않는다.
+
+
+## WP-101 구현 기록 · 2026-12-29
+
+사용자 조건부 승인에 따른 로컬 AUTH/ADM 범위만 구체화했다. 기존 모든 ADR 후보를 일괄 accepted로 바꾸지 않는다.
+
+- ADR-007/009/017: 사용자 프로필 본인 전용 RLS, 관리자도 개인정보 기본 접근 불가, super-admin의 최소 계정목록·타인 역할 변경만 제공한다. 자기 역할 변경 거부와 기대 revision·행 잠금·감사 append는 한 RPC 트랜잭션이다. 공고 검수/게시 역할의 세부 분리는 WP-102 승인 전이다.
+- ADR-011: 기존 Node22와 호환되는 정확한 프로젝트 의존성 및 pnpm lock을 고정했다. 시스템 설치·원격 서비스 없이 개발했다. 실험적인 native Supabase 실행은 별도 사용자 답변을 기다린다. 버전/공식 근거는 [실행 문서](19_WP101_LOCAL_AUTH.md)에 기록했다.
+- ADR-022: WP-101의12개 operation만 실제 Zod에서 [구체 계약](../planning/wp101.openapi.json)으로 생성했다. 이전97개 계약은 원안 추적을 위해 보존하며 구현으로 오인하지 않는다.
+- 세션은 서버 HttpOnly 쿠키와 getUser 검증을 사용하고 비밀번호 복구는 제공자 복구 이벤트 및 서명된 단기 쿠키를 같은 세션에 묶는다. 원격 배포·도메인·메일·비용·보관정책은 이 로컬 구현이 결정하지 않는다.
+
+실제 DB 검증 전 보안 통과로 승인하지 않는다. 오류 시 신규 forward migration과 코드 후속 정정을 사용하며 reset·개인자료 삭제·기본 브랜치 병합을 하지 않는다.

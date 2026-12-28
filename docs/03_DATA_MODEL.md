@@ -83,3 +83,8 @@ erDiagram
 - 공식 날짜 및 자격 근거는 공고 버전 일치; applications.applied_version_id 동일 announcement, source_evidence 원문 위치 일치. 프로젝트가 다른 소유자의 founder/business 연결 금지.
 - 검색 indexes: announcements fiscal_year/status/program_id; versions title/support text 검색 전략(한국어 검색 방식 Phase 0 검증); official_events 날짜/월; bookmarks, applications project_id; project_members user_id. 필터 컬럼 인덱스와 EXPLAIN 검증. pgvector P1.
 - 사용자 삭제는 12번 정책; 감사 및 공공 공고 출처 보존, 개인 자료 최소화. 사용자 DB와 공고 운영 데이터를 별도 접근 정책으로 유지.
+
+
+## WP-101 로컬 구현 상태 · 2026-12-29
+
+사용자는 AUTH-001~005/ADM-002의 로컬 개발만 조건부 승인했다. 구현 계약·실행·권한 경계는 [WP-101 명세](19_WP101_LOCAL_AUTH.md), 실제 검사와 미실행은 [검증 보고서](../qa/wp101_report.md)를 따른다. 이 기록은 전체 제품·미해결 ADR·게시 데이터·운영 배포 승인이 아니다. 로컬 Auth/SQL/RLS 실행은 별도 실행기 승인 대기다. 전체 설계의 테이블·화면·미구현 API는 구현 완료로 간주하지 않는다.

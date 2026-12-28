@@ -1,0 +1,2 @@
+-- Intentionally empty. Official held data are not imported.
+-- Synthetic Auth accounts are created explicitly by scripts/seed-auth-fixtures.ts.

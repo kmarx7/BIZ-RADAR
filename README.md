@@ -1,12 +1,18 @@
 # BIZ RADAR — Codex 개발 스타터 패키지 v1.0
 
-기준일 2026-12-28 | 상태: 설계안 / Phase 0만 실행 가능 | 실제 웹앱 코드 또는 운영 인프라 없음
+기준일 2026-12-29 | WP-101 로컬 개발 조건부 승인 | 공고 비게시 보류 / 외부 배포 없음
+
+## WP-101 로컬 개발
+
+인증·관리자 접근 경계를 `feat/auth-foundation`에서 구현 중이다. [실행 방법](docs/19_WP101_LOCAL_AUTH.md), [실제 검증 보고](qa/wp101_report.md), [WP-102 준비안](docs/20_WP102_PREPARATION.md)을 참조한다. `sh scripts/pnpm.sh dev`로 로컬 앱을 실행한다. 프로젝트 내부 pnpm 준비와 설치 명령은 실행 문서에 있다.
+
+실제 Auth/DB 실행기는 승인 대기 중이다. 환경이 없으면 로그인 폼은 서비스 준비 상태이며 가짜 성공을 표시하지 않는다. 운영 배포·기본 브랜치 병합은 하지 않는다.
 
 ## Phase 0 조사 결과
 
-2026-12-28 WP-000 조사 산출물을 추가했다. **G0 미승인·공식 집계 차이 미해결, Phase 1 실행 금지 유지.** [종료보고](qa/phase0_report.md), [데이터 검증](docs/14_DATA_VALIDATION_REPORT.md), [설계 보완](docs/16_PHASE0_DESIGN_REVIEW.md), [Phase 1 계획](docs/17_PHASE1_EXECUTION_PLAN.md), [실제 테스트 결과](qa/TEST_REPORT.md)를 순서대로 검토한다. 재현 명령: `python3 qa/phase0_analyze.py`, `python3 qa/build_phase0_contracts.py`, `python3 qa/verify_phase0.py`, `python3 qa/validate_package.py`. Python 분석 의존성은 qa 보고서에 기록하며 앱 의존성은 설치하지 않았다.
+2026-12-28 WP-000 조사 산출물을 추가했다. **공식 집계 차이는 미해결·공고 비게시 보류. 후속 사용자 승인으로 WP-101 로컬 개발만 조건부 허용.** [종료보고](qa/phase0_report.md), [데이터 검증](docs/14_DATA_VALIDATION_REPORT.md), [설계 보완](docs/16_PHASE0_DESIGN_REVIEW.md), [Phase 1 계획](docs/17_PHASE1_EXECUTION_PLAN.md), [실제 테스트 결과](qa/TEST_REPORT.md)를 순서대로 검토한다. 재현 명령: `python3 qa/phase0_analyze.py`, `python3 qa/build_phase0_contracts.py`, `python3 qa/verify_phase0.py`, `python3 qa/validate_package.py`. 당시 Python 분석 의존성은 qa 보고서에 기록했다. 현재 앱 의존성/검사는 WP-101 문서를 따른다. Phase0 생성·검증 스크립트는 당시 산출물 재현용이며 승인 기록/계약을 덮어쓸 수 있으므로 현재 폴더에서 그대로 재실행하지 않는다. 현재 무변경 검사는 `sh scripts/pnpm.sh test:data-hold`와 `python3 qa/validate_package.py`를 사용한다.
 
-사용자 요청에 따라 Git 저장 및 push를 수행한다. 기능 변경은 별도 브랜치로 분리하며 이번 작업 브랜치는 `phase0/reconciliation-design`이다. push는 Phase 1/배포/기본 브랜치 병합 승인이 아니다.
+사용자 요청에 따라 Git 저장 및 push를 수행한다. 기능 변경은 별도 브랜치로 분리하며 Phase0 브랜치는 `phase0/reconciliation-design`, 현재 WP-101 브랜치는 `feat/auth-foundation`이다. push는 Phase 1/배포/기본 브랜치 병합 승인이 아니다.
 
 ## 시작 방법
 

@@ -1,6 +1,6 @@
 {
-  "version": "1.1-phase0-proposed",
-  "phase0_only": true,
+  "version": "1.2-wp101-local",
+  "phase0_only": false,
   "require_user_approval_for_next_phase": true,
   "notes": "IDs 범위 및 P0/P1은 해당 단계 요구사항 참조. 테스트 그룹에 후속 기능이 포함된 경우 현재 단계 아닌 부분은 N/A 및 사유 명시. deliverables는 미래 생성 경로이며 현재 존재하지 않을 수 있음.",
   "packages": [
@@ -42,7 +42,7 @@
         "운영 DB",
         "외부 연동/배포"
       ],
-      "status": "ANALYSIS_COMPLETE_G0_BLOCKED",
+      "status": "ANALYSIS_REVIEWED_UNRESOLVED_DATA_HOLD_APPROVED",
       "entry_conditions": [
         "지침·원본4개 해시·문서 확인"
       ],
@@ -74,17 +74,26 @@
       ],
       "deliverables": [
         "package.json",
+        "pnpm-lock.yaml",
         "src/app",
         "src/components",
+        "src/server",
         "supabase/migrations",
         "tests",
-        ".github/workflows"
+        "scripts",
+        "planning/wp101.openapi.json",
+        "docs/19_WP101_LOCAL_AUTH.md",
+        "qa/wp101_report.md"
       ],
       "approval_gate": null,
       "excluded": [
-        "외부 배포"
+        "외부 배포",
+        "외부 서비스 연동",
+        "시스템 도구 설치",
+        "공고 import/게시",
+        "원격 CI 실행"
       ],
-      "status": "BLOCKED_USER_APPROVAL",
+      "status": "IMPLEMENTED_RUNTIME_VERIFICATION_BLOCKED",
       "entry_conditions": [
         "명시적 G0 사용자 승인",
         "선행 WP 완료 및 해당 단계 승인",
@@ -97,7 +106,11 @@
       ],
       "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인",
       "detail_plan": "docs/17_PHASE1_EXECUTION_PLAN.md",
-      "scope_review": "docs/18_G0_REVIEW_AND_WP101_SCOPE.md"
+      "scope_review": "docs/18_G0_REVIEW_AND_WP101_SCOPE.md",
+      "completion_blockers": [
+        "Local runtime approval pending",
+        "Actual Auth, SQL/RLS and three authentication E2E tests not executed"
+      ]
     },
     {
       "id": "WP-102",
@@ -148,7 +161,7 @@
         "원본/개인자료 보존 및 rollback 검증"
       ],
       "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인",
-      "detail_plan": "docs/17_PHASE1_EXECUTION_PLAN.md"
+      "detail_plan": "docs/20_WP102_PREPARATION.md"
     },
     {
       "id": "WP-103",
@@ -577,12 +590,20 @@
     }
   ],
   "approval": {
-    "G0": "BLOCKED_PENDING_REVIEW",
+    "G0": "CONDITIONALLY_APPROVED_WP101_ONLY",
     "phase1_approved": false,
     "push_authorized": true,
     "feature_branch_policy": "separate branch when functionality differs",
     "merge_or_deploy_authorized": false,
     "pending_review_document": "docs/18_G0_REVIEW_AND_WP101_SCOPE.md",
-    "pending_hold_proposal": "planning/g0_hold_proposal.json"
+    "pending_hold_proposal": "planning/g0_hold_proposal.json",
+    "approved_packages": [
+      "WP-101"
+    ],
+    "approved_at": "2026-12-29",
+    "approval_source": "Explicit user conditional WP-101 authorization",
+    "data_hold_release_approved": false,
+    "system_tool_installation_approved": false,
+    "external_integration_approved": false
   }
 }

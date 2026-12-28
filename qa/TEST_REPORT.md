@@ -49,3 +49,10 @@ agent-browser eval에 셸 redirection/heredoc을 결합한 일부 호출은 sock
 원본 DOCX 파일명이 NFD Unicode로 저장되어 있다. 원문 바이트/위치를 보존한다. 이 저장소는 core.precomposeunicode=true로 Git에 NFC 경로를 기록하므로 manifest와 README는 NFC 참조를 유지한다. Linux 체크아웃에서도 Git에 기록된 이름을 기준으로 사용한다. [계약검증](evidence/contract_checks.json)의 unicodeNfdPaths에 실제 경로를 기록했다.
 
 Git staging 검사에서 기존 문서의 후행공백과 추출문서 원문공백을 탐지했다(exit2). 수정된 설계문서의 후행공백을 정리하고 원문추출 txt는 .gitattributes로 공백보존해 최종 staged diff 검사를 수행한다.
+
+
+## WP-101 조건부 로컬 개발 · 2026-12-29
+
+위 내용은 Phase0 당시 기록이다. 이후 사용자는 미해결 데이터 비게시 보류와 WP-101만 조건부 승인했다. 현재 타입/린트/29단위/production build 및9화면·보안 E2E는 PASS, 실제 인증 E2E3개 SKIPPED, 통합 Auth/SQL/RLS는 환경 부재로 NOT_RUN/exit2다. 공고 검수 완료·보안 전체 통과·WP-101 완료로 표시하지 않는다. 실행기 승인은 별도 대기다.
+
+변경·실행·테스트 범위·미해결·롤백은 [WP-101 보고서](wp101_report.md), 실제 집계는 [증거](evidence/wp101/verification.json)를 따른다. 기존 Phase0 오프라인 검증의 원본/보류 상태를 유지했고 데이터8개 해시는 불변이다.

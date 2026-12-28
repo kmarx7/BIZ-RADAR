@@ -72,7 +72,21 @@
       ],
       "contractStatus": "provider-managed-auth",
       "phase1Policy": "visible-only-implemented-actions",
-      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json",
+      "wp101OperationIds": [
+        "get_api_v1_auth_csrf",
+        "post_api_v1_auth_sign_up",
+        "post_api_v1_auth_sign_in",
+        "post_api_v1_auth_forgot_password",
+        "post_api_v1_auth_reset_password",
+        "post_api_v1_auth_sign_out",
+        "get_api_v1_me",
+        "auth_callback",
+        "auth_confirm"
+      ],
+      "wp101Contract": "planning/wp101.openapi.json",
+      "wp101ImplementationStatus": "implemented-runtime-verification-pending",
+      "wp101Evidence": "qa/wp101_report.md"
     },
     {
       "screenId": "U03",
@@ -1007,7 +1021,15 @@
       ],
       "contractStatus": "proposed",
       "phase1Policy": "visible-only-implemented-actions",
-      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json",
+      "wp101OperationIds": [
+        "get_api_v1_admin_users",
+        "get_api_v1_admin_users__id__roles",
+        "patch_api_v1_admin_users__id__roles"
+      ],
+      "wp101Contract": "planning/wp101.openapi.json",
+      "wp101ImplementationStatus": "implemented-runtime-verification-pending",
+      "wp101Evidence": "qa/wp101_report.md"
     },
     {
       "screenId": "A03",

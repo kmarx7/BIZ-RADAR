@@ -1,0 +1,9 @@
+{
+  "runtime": "native",
+  "status": "AWAITING_USER_APPROVAL",
+  "approved": false,
+  "note": "Experimental official Supabase native runtime; local cache/data only. Do not start until the pending environment question is answered.",
+  "system_installation_approved": false,
+  "external_service_creation_approved": false,
+  "costs_approved": false
+}

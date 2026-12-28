@@ -48,3 +48,8 @@ UI component → feature hook → API → domain service → repository. 도메�
 
 ## 운영 계획 (실행 금지)
 로컬/preview/staging/production 별 환경·비밀키 및 DB. CI에서 lint/typecheck/unit/integration/build/E2E; 적용 전 migration dry-run, 백업·restore 검증. 배포는 승인된 immutable revision, 장애 시 이전 배포로 롤백과 DB forward-fix 또는 승인된 restore. 기존 데이터 파괴적 변경은 백업, 영향 분석, 승인. 운영 모니터: API 실패/latency, 수집 실패, 검수 적체, AI 비용, 알림 실패. 비밀정보/개인정보 로그 금지.
+
+
+## WP-101 로컬 구현 상태 · 2026-12-29
+
+사용자는 AUTH-001~005/ADM-002의 로컬 개발만 조건부 승인했다. 구현 계약·실행·권한 경계는 [WP-101 명세](19_WP101_LOCAL_AUTH.md), 실제 검사와 미실행은 [검증 보고서](../qa/wp101_report.md)를 따른다. 이 기록은 전체 제품·미해결 ADR·게시 데이터·운영 배포 승인이 아니다. 로컬 Auth/SQL/RLS 실행은 별도 실행기 승인 대기다. 전체 설계의 테이블·화면·미구현 API는 구현 완료로 간주하지 않는다.

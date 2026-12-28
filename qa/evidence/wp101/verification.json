@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-29",
+  "wp": "WP-101",
+  "status": "IMPLEMENTED_RUNTIME_VERIFICATION_BLOCKED",
+  "checks": [
+    {
+      "command": "sh scripts/pnpm.sh typecheck",
+      "result": "PASS",
+      "exitCode": 0
+    },
+    {
+      "command": "sh scripts/pnpm.sh lint; final npm run lint",
+      "result": "PASS",
+      "exitCode": 0
+    },
+    {
+      "command": "sh scripts/pnpm.sh test",
+      "result": "PASS",
+      "exitCode": 0,
+      "passed": 29
+    },
+    {
+      "command": "npm run build",
+      "result": "PASS",
+      "exitCode": 0,
+      "framework": "Next.js 16.5.3"
+    },
+    {
+      "command": "npm run test:e2e",
+      "result": "PARTIAL",
+      "exitCode": 0,
+      "passed": 9,
+      "skipped": 3,
+      "failed": 0
+    },
+    {
+      "command": "npm run test:integration",
+      "result": "NOT_RUN",
+      "exitCode": 2,
+      "assertionsExecuted": 0,
+      "reason": "Real local Auth/PostgreSQL and fixtures absent; runtime approval pending"
+    },
+    {
+      "command": "npm run test:data-hold",
+      "result": "PASS",
+      "exitCode": 0,
+      "unchangedFiles": 8
+    },
+    {
+      "command": "npm audit --omit=dev --json",
+      "result": "PASS",
+      "exitCode": 0,
+      "vulnerabilities": 0
+    },
+    {
+      "command": "pnpm install --lockfile-only --frozen-lockfile --offline --cache-dir .cache/pnpm-cache",
+      "result": "PASS",
+      "exitCode": 0
+    },
+    {
+      "command": "agent-browser production smoke http://127.0.0.1:3001/login",
+      "result": "PASS",
+      "port": 3001,
+      "nonceScripts": 13,
+      "passwordVisibilityHydrated": true,
+      "horizontalOverflow390": false
+    },
+    {
+      "command": "python3 qa/validate_package.py",
+      "result": "PASS",
+      "exitCode": 0,
+      "originalSourceHashes": 4,
+      "markdownFiles": 29,
+      "relativeLinks": 183,
+      "workPackages": 12
+    },
+    {
+      "command": "WP-101 contract and installed-version check",
+      "result": "PASS",
+      "exitCode": 0,
+      "operations": 12,
+      "allReferencesResolve": true,
+      "originalAgentsPreserved": true
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS",
+      "exitCode": 0
+    }
+  ],
+  "sourceDataChanged": false,
+  "publishedSourceRows": 0,
+  "databaseMigrated": false,
+  "nativeRuntimeStarted": false,
+  "mergePerformed": false,
+  "deployed": false,
+  "notes": "Commands/results recorded from actual execution in this session; this does not certify real Auth/RLS or WP completion."
+}
