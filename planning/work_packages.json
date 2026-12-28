@@ -96,7 +96,8 @@
         "원본/개인자료 보존 및 rollback 검증"
       ],
       "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인",
-      "detail_plan": "docs/17_PHASE1_EXECUTION_PLAN.md"
+      "detail_plan": "docs/17_PHASE1_EXECUTION_PLAN.md",
+      "scope_review": "docs/18_G0_REVIEW_AND_WP101_SCOPE.md"
     },
     {
       "id": "WP-102",
@@ -580,6 +581,8 @@
     "phase1_approved": false,
     "push_authorized": true,
     "feature_branch_policy": "separate branch when functionality differs",
-    "merge_or_deploy_authorized": false
+    "merge_or_deploy_authorized": false,
+    "pending_review_document": "docs/18_G0_REVIEW_AND_WP101_SCOPE.md",
+    "pending_hold_proposal": "planning/g0_hold_proposal.json"
   }
 }
