@@ -1,0 +1,213 @@
+[
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:중앙부처:13",
+      "sheet": "중앙부처",
+      "row": 13,
+      "name": "여성창업지원",
+      "authority": "중소벤처\n기업부\n(중소기업\n제도과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:중앙부처:45",
+      "sheet": "중앙부처",
+      "row": 45,
+      "name": "여성창업지원",
+      "authority": "중소벤처\n기업부\n(중소기업\n제도과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:중앙부처:96",
+      "sheet": "중앙부처",
+      "row": 96,
+      "name": "여성창업지원",
+      "authority": "중소벤처\n기업부\n(중소기업\n제도과)"
+    }
+  ],
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:중앙부처:42",
+      "sheet": "중앙부처",
+      "row": 42,
+      "name": "해양신산업 인큐베이팅 지원",
+      "authority": "해양수산부\n(해양수산과학\n기술정책과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:중앙부처:52",
+      "sheet": "중앙부처",
+      "row": 52,
+      "name": "해양신산업 인큐베이팅 지원",
+      "authority": "해양수산부\n(해양수산과학\n기술정책과)"
+    }
+  ],
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:중앙부처:59",
+      "sheet": "중앙부처",
+      "row": 59,
+      "name": "청년농업인 R&D 기술창업 통합관리 지원",
+      "authority": "농촌진흥청\n(농촌지원\n정책과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:235",
+      "sheet": "지방정부",
+      "row": 235,
+      "name": "청년 농업인 R&D 기술 창업 통합관리 지원",
+      "authority": "경기도\n양평군\n(농업\n경영과)"
+    }
+  ],
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:22",
+      "sheet": "지방정부",
+      "row": 22,
+      "name": "중장년 재도약 창업지원사업",
+      "authority": "전남광주\n통합특별시\n곡성군\n(인구\n정책과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:355",
+      "sheet": "지방정부",
+      "row": 355,
+      "name": "중장년 재도약 창업지원사업",
+      "authority": "충청남도\n(미래산업과)"
+    }
+  ],
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:38",
+      "sheet": "지방정부",
+      "row": 38,
+      "name": "금천 청년꿈터 운영",
+      "authority": "서울특별시\n금천구\n(일자리\n청년과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:181",
+      "sheet": "지방정부",
+      "row": 181,
+      "name": "금천 청년꿈터 운영",
+      "authority": "서울특별시\n금천구\n(일자리\n청년과)"
+    }
+  ],
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:45",
+      "sheet": "지방정부",
+      "row": 45,
+      "name": "청년창업지원센터 운영",
+      "authority": "울산광역시\n북구\n(경제\n일자리과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:321",
+      "sheet": "지방정부",
+      "row": 321,
+      "name": "청년창업지원센터 운영",
+      "authority": "경상북도\n영천시\n(미래\n교육과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:385",
+      "sheet": "지방정부",
+      "row": 385,
+      "name": "청년창업지원센터 운영",
+      "authority": "인천광역시\n검단구\n(기업\n일자리정책과)"
+    }
+  ],
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:66",
+      "sheet": "지방정부",
+      "row": 66,
+      "name": "창업기업(예비창업자)\n지원",
+      "authority": "경상남도\n통영시\n(일자리\n경제과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:85",
+      "sheet": "지방정부",
+      "row": 85,
+      "name": "창업기업(예비창업자)\n지원",
+      "authority": "경상남도\n통영시\n(일자리\n경제과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:196",
+      "sheet": "지방정부",
+      "row": 196,
+      "name": "창업기업(예비창업자)\n지원",
+      "authority": "경상남도\n통영시\n(일자리\n경제과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:250",
+      "sheet": "지방정부",
+      "row": 250,
+      "name": "창업기업(예비창업자)\n지원",
+      "authority": "경상남도\n통영시\n(일자리\n경제과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:284",
+      "sheet": "지방정부",
+      "row": 284,
+      "name": "창업기업(예비창업자)\n지원",
+      "authority": "경상남도\n통영시\n(일자리\n경제과)"
+    }
+  ],
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:78",
+      "sheet": "지방정부",
+      "row": 78,
+      "name": "창업아카데미",
+      "authority": "경기도\n용인시\n(기업지원과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:82",
+      "sheet": "지방정부",
+      "row": 82,
+      "name": "창업아카데미",
+      "authority": "충청남도"
+    }
+  ],
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:134",
+      "sheet": "지방정부",
+      "row": 134,
+      "name": "청년창업 지원사업",
+      "authority": "강원\n특별자치도\n철원군\n(일자리\n정책과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:394",
+      "sheet": "지방정부",
+      "row": 394,
+      "name": "청년창업지원사업",
+      "authority": "울산광역시\n동구\n(경제정책과)"
+    }
+  ],
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:201",
+      "sheet": "지방정부",
+      "row": 201,
+      "name": "국내외 판로개척 지원사업",
+      "authority": "서울특별시\n관악구\n(일자리\n벤처과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:408",
+      "sheet": "지방정부",
+      "row": 408,
+      "name": "국내외 판로개척 지원사업",
+      "authority": "서울특별시\n관악구\n(일자리\n벤처과)"
+    }
+  ],
+  [
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:265",
+      "sheet": "지방정부",
+      "row": 265,
+      "name": "청년 창업자 임차료 지원사업",
+      "authority": "경기도\n양평군\n(가족\n복지과)"
+    },
+    {
+      "programId": "provisional-program:463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656:지방정부:389",
+      "sheet": "지방정부",
+      "row": 389,
+      "name": "청년 창업자 임차료 지원사업",
+      "authority": "경기도\n파주시\n(청년\n청소년과)"
+    }
+  ]
+]

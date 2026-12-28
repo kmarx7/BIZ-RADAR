@@ -1,0 +1,18 @@
+# Never commit secrets or personal documents
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+.next/
+dist/
+coverage/
+playwright-report/
+test-results/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+data/private/
+uploads/

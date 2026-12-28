@@ -1,0 +1,585 @@
+{
+  "version": "1.1-phase0-proposed",
+  "phase0_only": true,
+  "require_user_approval_for_next_phase": true,
+  "notes": "IDs 범위 및 P0/P1은 해당 단계 요구사항 참조. 테스트 그룹에 후속 기능이 포함된 경우 현재 단계 아닌 부분은 N/A 및 사유 명시. deliverables는 미래 생성 경로이며 현재 존재하지 않을 수 있음.",
+  "packages": [
+    {
+      "id": "WP-000",
+      "phase": 0,
+      "title": "원본 데이터 전수 검증 및 설계 확정",
+      "depends_on": [],
+      "requirements": [
+        "DATA-001~010",
+        "PRD/DB/API/36화면/보안/AI/캘린더 교차검토"
+      ],
+      "tests": [
+        "T-001",
+        "T-002",
+        "T-003",
+        "T-004",
+        "T-037"
+      ],
+      "deliverables": [
+        "docs/14_DATA_VALIDATION_REPORT.md",
+        "data/staging/raw_rows.jsonl",
+        "data/validated/programs.jsonl",
+        "data/validated/announcements.jsonl",
+        "data/rejected/issues.jsonl",
+        "data/manifests/reconciliation.json",
+        "qa/phase0_report.md",
+        "qa/TEST_REPORT.md",
+        "docs/16_PHASE0_DESIGN_REVIEW.md",
+        "docs/17_PHASE1_EXECUTION_PLAN.md",
+        "planning/screen_traceability.json",
+        "planning/api_contract.openapi.json",
+        "qa/phase0_analyze.py",
+        "qa/verify_phase0.py"
+      ],
+      "approval_gate": "G0",
+      "excluded": [
+        "웹앱 구현",
+        "운영 DB",
+        "외부 연동/배포"
+      ],
+      "status": "ANALYSIS_COMPLETE_G0_BLOCKED",
+      "entry_conditions": [
+        "지침·원본4개 해시·문서 확인"
+      ],
+      "acceptance": [
+        "모든 원본 행 식별 및 미해결 명시",
+        "해시/Decimal/일정/재현성 실제검사",
+        "공식집계 차이 해결 또는 사용자 승인 보류",
+        "G0 사용자 검토"
+      ],
+      "rollback": "파생 파일은 재생성 가능; 초기 원본 해시 및 원안 내용 보존; 원격은 force-push 대신 후속 정정 커밋"
+    },
+    {
+      "id": "WP-101",
+      "phase": 1,
+      "title": "앱 shell 및 인증·권한",
+      "depends_on": [
+        "WP-000"
+      ],
+      "requirements": [
+        "AUTH-001~005",
+        "ADM-002"
+      ],
+      "tests": [
+        "T-005",
+        "T-006",
+        "T-032",
+        "T-034",
+        "T-036"
+      ],
+      "deliverables": [
+        "package.json",
+        "src/app",
+        "src/components",
+        "supabase/migrations",
+        "tests",
+        ".github/workflows"
+      ],
+      "approval_gate": null,
+      "excluded": [
+        "외부 배포"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인",
+      "detail_plan": "docs/17_PHASE1_EXECUTION_PLAN.md"
+    },
+    {
+      "id": "WP-102",
+      "phase": 1,
+      "title": "공고 도메인 및 관리자 게시",
+      "depends_on": [
+        "WP-101"
+      ],
+      "requirements": [
+        "DATA-001~010",
+        "ADM-001",
+        "ADM-003~010",
+        "PRG-001",
+        "PRG-009"
+      ],
+      "tests": [
+        "T-001",
+        "T-002",
+        "T-003",
+        "T-004",
+        "T-024",
+        "T-025",
+        "T-026",
+        "T-032",
+        "T-036"
+      ],
+      "deliverables": [
+        "src/features/admin",
+        "src/server",
+        "supabase/migrations",
+        "supabase/tests",
+        "scripts/import"
+      ],
+      "approval_gate": null,
+      "excluded": [
+        "자동 수집",
+        "AI 추출"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인",
+      "detail_plan": "docs/17_PHASE1_EXECUTION_PLAN.md"
+    },
+    {
+      "id": "WP-103",
+      "phase": 1,
+      "title": "프로젝트·프로필·탐색",
+      "depends_on": [
+        "WP-102"
+      ],
+      "requirements": [
+        "PROF-001~005",
+        "PROJ-001~002",
+        "PRG-001~007",
+        "PRG-009~010"
+      ],
+      "tests": [
+        "T-007",
+        "T-008",
+        "T-009",
+        "T-010",
+        "T-011",
+        "T-032",
+        "T-034",
+        "T-036"
+      ],
+      "deliverables": [
+        "src/features/projects",
+        "src/features/programs",
+        "src/features/search",
+        "src/app"
+      ],
+      "approval_gate": null,
+      "excluded": [
+        "공고 비교",
+        "팀",
+        "자동 신청"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인",
+      "detail_plan": "docs/17_PHASE1_EXECUTION_PLAN.md"
+    },
+    {
+      "id": "WP-104",
+      "phase": 1,
+      "title": "대시보드 및 캘린더",
+      "depends_on": [
+        "WP-103"
+      ],
+      "requirements": [
+        "DASH-001~010",
+        "CAL-001~014"
+      ],
+      "tests": [
+        "T-012",
+        "T-013",
+        "T-014",
+        "T-015",
+        "T-016",
+        "T-017",
+        "T-033",
+        "T-034",
+        "T-035",
+        "T-036"
+      ],
+      "deliverables": [
+        "src/features/dashboard",
+        "src/features/calendar",
+        "src/components/calendar"
+      ],
+      "approval_gate": null,
+      "excluded": [
+        "ICS",
+        "알림 자동화"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인",
+      "detail_plan": "docs/17_PHASE1_EXECUTION_PLAN.md",
+      "notes": "DASH-008 deterministic 후보 활성화는 WP-105 ELG 이후. Phase 1에서는 AI job 호출 없음."
+    },
+    {
+      "id": "WP-105",
+      "phase": 1,
+      "title": "규칙 진단 및 신청 추적",
+      "depends_on": [
+        "WP-103",
+        "WP-104"
+      ],
+      "requirements": [
+        "ELG-001~012",
+        "APP-001~005",
+        "DASH-008(규칙후보 활성화)"
+      ],
+      "tests": [
+        "T-019",
+        "T-020",
+        "T-021",
+        "T-022",
+        "T-023",
+        "T-032",
+        "T-033",
+        "T-034",
+        "T-035",
+        "T-036"
+      ],
+      "deliverables": [
+        "src/features/eligibility",
+        "src/features/applications",
+        "src/features/checklists",
+        "src/features/documents"
+      ],
+      "approval_gate": null,
+      "excluded": [
+        "AI",
+        "외부 제출"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인",
+      "detail_plan": "docs/17_PHASE1_EXECUTION_PLAN.md"
+    },
+    {
+      "id": "WP-106",
+      "phase": 1,
+      "title": "MVP 통합 검증",
+      "depends_on": [
+        "WP-105"
+      ],
+      "requirements": [
+        "P0"
+      ],
+      "tests": [
+        "T-005",
+        "T-006",
+        "T-007",
+        "T-008",
+        "T-009",
+        "T-010",
+        "T-011",
+        "T-012",
+        "T-013",
+        "T-014",
+        "T-015",
+        "T-016",
+        "T-017",
+        "T-019",
+        "T-020",
+        "T-021",
+        "T-022",
+        "T-023",
+        "T-024",
+        "T-025",
+        "T-026",
+        "T-032",
+        "T-033",
+        "T-034",
+        "T-035",
+        "T-036"
+      ],
+      "deliverables": [
+        "qa/TEST_REPORT.md",
+        "qa/phase1_report.md"
+      ],
+      "approval_gate": "G1",
+      "excluded": [
+        "승인 없는 배포",
+        "P1 구현"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인",
+      "detail_plan": "docs/17_PHASE1_EXECUTION_PLAN.md"
+    },
+    {
+      "id": "WP-201",
+      "phase": 2,
+      "title": "AI 엔진 및 추천/추출",
+      "depends_on": [
+        "WP-106"
+      ],
+      "requirements": [
+        "AI-001~007",
+        "DASH-008",
+        "ADM-007"
+      ],
+      "tests": [
+        "T-027",
+        "T-028",
+        "T-032",
+        "T-035",
+        "T-036"
+      ],
+      "deliverables": [
+        "src/features/recommendations",
+        "src/features/documents",
+        "prompts",
+        "tests/fixtures"
+      ],
+      "approval_gate": null,
+      "excluded": [
+        "무승인 실제 API 호출",
+        "자동 게시"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인"
+    },
+    {
+      "id": "WP-202",
+      "phase": 2,
+      "title": "수집·알림·비교 및 운영 지표",
+      "depends_on": [
+        "WP-201"
+      ],
+      "requirements": [
+        "ADM-006",
+        "ADM-011~012",
+        "PRG-008",
+        "CAL-016",
+        "NOTIF-001~004"
+      ],
+      "tests": [
+        "T-011",
+        "T-018",
+        "T-025",
+        "T-029",
+        "T-031",
+        "T-035",
+        "T-036"
+      ],
+      "deliverables": [
+        "src/features/notifications",
+        "src/features/admin",
+        "scripts/ingestion",
+        "src/server/jobs"
+      ],
+      "approval_gate": null,
+      "excluded": [
+        "ICS",
+        "미승인 수집"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인"
+    },
+    {
+      "id": "WP-203",
+      "phase": 2,
+      "title": "P1 통합 검증",
+      "depends_on": [
+        "WP-202"
+      ],
+      "requirements": [
+        "P1"
+      ],
+      "tests": [
+        "T-018",
+        "T-027",
+        "T-028",
+        "T-029",
+        "T-033",
+        "T-034",
+        "T-035",
+        "T-036"
+      ],
+      "deliverables": [
+        "qa/phase2_report.md",
+        "qa/TEST_REPORT.md"
+      ],
+      "approval_gate": "G2",
+      "excluded": [
+        "P2 구현"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인"
+    },
+    {
+      "id": "WP-301",
+      "phase": 3,
+      "title": "ICS 및 수행·집행 관리",
+      "depends_on": [
+        "WP-203"
+      ],
+      "requirements": [
+        "CAL-015",
+        "FUND-001~004"
+      ],
+      "tests": [
+        "T-018",
+        "T-030",
+        "T-032",
+        "T-033",
+        "T-034",
+        "T-035",
+        "T-036"
+      ],
+      "deliverables": [
+        "src/features/funding",
+        "src/features/calendar",
+        "qa/phase3_report.md"
+      ],
+      "approval_gate": "G3",
+      "excluded": [
+        "기관 정산 연동",
+        "OAuth 자동 연동"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인"
+    },
+    {
+      "id": "WP-401",
+      "phase": 4,
+      "title": "팀·구독·기관 기능",
+      "depends_on": [
+        "WP-301"
+      ],
+      "requirements": [
+        "PROJ-003",
+        "BILL-001"
+      ],
+      "tests": [
+        "T-006",
+        "T-008",
+        "T-031",
+        "T-032",
+        "T-033",
+        "T-034",
+        "T-035",
+        "T-036"
+      ],
+      "deliverables": [
+        "src/features/projects",
+        "src/features/billing",
+        "qa/phase4_report.md"
+      ],
+      "approval_gate": "G4",
+      "excluded": [
+        "미승인 결제 및 배포"
+      ],
+      "status": "BLOCKED_USER_APPROVAL",
+      "entry_conditions": [
+        "명시적 G0 사용자 승인",
+        "선행 WP 완료 및 해당 단계 승인",
+        "작업 시작 전 범위·예상파일·검증명령 제시"
+      ],
+      "acceptance": [
+        "해당 요구사항 정상/경계/실패/권한 테스트 실제 증거",
+        "기능/API/DB/화면/문서 추적 및 미실행 명시",
+        "원본/개인자료 보존 및 rollback 검증"
+      ],
+      "rollback": "사용자자료 리셋 금지; 로컬 schema 역호환/forward-fix 및 변경단위 복구계획; 운영은 별도승인"
+    }
+  ],
+  "approval": {
+    "G0": "BLOCKED_PENDING_REVIEW",
+    "phase1_approved": false,
+    "push_authorized": true,
+    "feature_branch_policy": "separate branch when functionality differs",
+    "merge_or_deploy_authorized": false
+  }
+}

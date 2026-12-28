@@ -1,0 +1,253 @@
+{
+  "parserVersion": "phase0-parser-1",
+  "sourceHashes": {
+    "data/raw/2027_startup_support_notice.pdf": "beb60a677359235aee4be66d58179fabf88933a8191dc035e73b42fd6c29b54b",
+    "data/raw/2027_startup_support_overview.xlsx": "463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656",
+    "reference/BIZ_RADAR_2027_사업기획서.docx": "a5e8a9ab493c2fee2cc6e87b679f3addd6398a574c595df961a7fc243a9ce3d9",
+    "reference/BIZ_RADAR_UIUX_Prototype.html": "0816e8e5e860939ead35b78be7e8d0df1286fa6ba57351018567bc14e471f255"
+  },
+  "validationMeaning": "structural/traceable extraction only; NO human approval or publishable records",
+  "officialClaims": {
+    "sourcePdfPages": [
+      2,
+      3,
+      4
+    ],
+    "institutions": 112,
+    "programs": 521,
+    "recruitmentPrograms": 503,
+    "announcements": 511,
+    "centralPrograms": 110,
+    "localPrograms": 411,
+    "centralAnnouncements": 105,
+    "localAnnouncements": 406,
+    "totalBudgetKrw": 4694300000000,
+    "recruitmentBudgetKrw": 3754400000000
+  },
+  "observed": {
+    "physicalRows": 549,
+    "numberedRows": 522,
+    "announcementCandidates": 508,
+    "publishablePrograms": 0,
+    "publishableAnnouncements": 0,
+    "matchedTitleRows": 527,
+    "titleRows": 527,
+    "pdfPages": 131,
+    "detailPagesWithoutTitleMatch": [],
+    "fieldTextMatches": 5708,
+    "fieldComparisons": 5708,
+    "markerOnlyFields": 506,
+    "issueCount": 610,
+    "issueCodes": {
+      "INDIVIDUAL_NOTICE_REVIEW_REQUIRED": 508,
+      "CROSS_YEAR_LITERAL": 26,
+      "APPLICANT_INSTITUTION": 7,
+      "NO_NOTICE_STYLE_CONFLICT": 1,
+      "SCHEDULE_UNKNOWN": 29,
+      "MULTI_NOTICE_SCOPE_CANDIDATE": 4,
+      "TARGET_CONTINUATION": 2,
+      "SECTION_COUNT_MISMATCH": 1,
+      "NAME_DUPLICATE_CANDIDATE": 27,
+      "COUNT_PROGRAMS": 1,
+      "COUNT_RECRUIT_PROGRAMS": 1,
+      "COUNT_ANNOUNCEMENTS": 1,
+      "BUDGET_SUM_SCOPE": 1,
+      "OFFICIAL_ACCESS_UNVERIFIED": 1
+    },
+    "duplicateNameGroups": 11
+  },
+  "sheets": [
+    {
+      "sheet": "중앙부처",
+      "rows": 122,
+      "columns": 11,
+      "rowClasses": {
+        "header": 2,
+        "section": 8,
+        "numbered": 110,
+        "announcement_candidates": 102,
+        "explicit_no_current_year_notice": 1,
+        "no_recruit_gray_corroborated": 7,
+        "target_continuation": 2
+      },
+      "ordinalResetRows": [
+        21,
+        54,
+        65,
+        79,
+        83,
+        95,
+        109
+      ],
+      "sections": {
+        "◇ 예비창업자 발굴 및 창업문화 확산 (16건)": 16,
+        "◇ 단계별 창업기업 성장 지원 (30건)": 30,
+        "◇ 기술기반 창업촉진 및 스케일업 촉진 (10건)": 10,
+        "◇ 지역창업 활성화 (13건)": 13,
+        "◇ 재도전 및 재창업 촉진 (3건)": 3,
+        "◇ 대상·분야별 특화창업 활성화 (11건)": 11,
+        "◇ 창업기업 글로벌 진출 촉진 (13건)": 13,
+        "◇ 금융 지원(자금, 보증 등) 및 R&D (14건)": 14
+      },
+      "mergedRanges": [
+        "A108:K108",
+        "A20:K20",
+        "A39:A41",
+        "A3:K3",
+        "A53:K53",
+        "A64:K64",
+        "A78:K78",
+        "A82:K82",
+        "A94:K94",
+        "B39:B41",
+        "C39:C41",
+        "D39:D41",
+        "E39:E41",
+        "G39:G41",
+        "H39:H41",
+        "I39:I41",
+        "J39:J41",
+        "K39:K41"
+      ],
+      "sourceCellBudgetSumsKrw": {
+        "recruitment": 3622086000000,
+        "total": 4512374000000
+      },
+      "budgetKindCounts": {
+        "recruitment": {
+          "amount": 91,
+          "zero": 5,
+          "unknown": 14
+        },
+        "total": {
+          "amount": 103,
+          "non_budget": 7
+        }
+      },
+      "schedulePrecisionCounts": {
+        "month": 89,
+        "unknown": 12,
+        "rolling": 9
+      }
+    },
+    {
+      "sheet": "지방정부",
+      "rows": 427,
+      "columns": 12,
+      "rowClasses": {
+        "header": 2,
+        "section": 8,
+        "numbered": 412,
+        "announcement_candidates": 406,
+        "no_recruit_gray_corroborated": 11,
+        "announcement_continuation": 5
+      },
+      "ordinalResetRows": [
+        102,
+        217,
+        252,
+        355,
+        359,
+        402,
+        420
+      ],
+      "sections": {
+        "◇ 예비창업자 발굴 및 창업문화 확산 (97건)": 97,
+        "◇ 단계별 창업기업 성장 지원 (108건)": 109,
+        "◇ 기술기반 창업촉진 및 스케일업 촉진 (34건)": 34,
+        "◇ 지역창업 활성화 (102건)": 102,
+        "◇ 재도전 및 재창업 촉진 (3건)": 3,
+        "◇ 대상·분야별 특화창업 활성화 (42건)": 42,
+        "◇ 창업기업 글로벌 진출 촉진 (17건)": 17,
+        "◇ 금융 지원(자금, 보증 등) 및 R&D (8건)": 8
+      },
+      "mergedRanges": [
+        "A101:L101",
+        "A116:A118",
+        "A210:A213",
+        "A216:L216",
+        "A251:L251",
+        "A354:L354",
+        "A358:L358",
+        "A3:L3",
+        "A401:L401",
+        "A419:L419",
+        "B116:B118",
+        "B210:B213",
+        "C116:C118",
+        "C210:C213",
+        "E210:E213",
+        "F210:F213",
+        "G116:G118",
+        "G210:G213",
+        "H210:H213",
+        "I116:I118",
+        "J116:J118",
+        "J210:J213",
+        "K116:K118",
+        "K210:K213",
+        "L116:L118",
+        "L210:L213"
+      ],
+      "sourceCellBudgetSumsKrw": {
+        "recruitment": 132269300000,
+        "total": 181953500000
+      },
+      "budgetKindCounts": {
+        "recruitment": {
+          "zero": 68,
+          "amount": 330,
+          "unknown": 16
+        },
+        "total": {
+          "amount": 406,
+          "non_budget": 5,
+          "unknown": 3
+        }
+      },
+      "schedulePrecisionCounts": {
+        "month": 320,
+        "rolling": 59,
+        "date": 2,
+        "unknown": 36
+      }
+    }
+  ],
+  "gate": "G0_BLOCKED_PENDING_REVIEW",
+  "userApproved": false,
+  "externalAccess": "none; Git remote separately authorized by user",
+  "artifacts": {
+    "data/staging/raw_rows.jsonl": {
+      "sha256": "13527d23d37465efebd2fb64d2931f63cdb7f73f2ecbaa211522319d24d12a6e",
+      "bytes": 3311584
+    },
+    "data/validated/programs.jsonl": {
+      "sha256": "c5c7d6f8f71898ab29adb8a915d03096d177dc38069b53cafb9b588915c2fefe",
+      "bytes": 3200925
+    },
+    "data/validated/announcements.jsonl": {
+      "sha256": "e963eb0154de28a48a12f6f11b0ec85204b713f6652ae544519587f5236aa502",
+      "bytes": 3673316
+    },
+    "data/rejected/issues.jsonl": {
+      "sha256": "18f1ad75e411874f228ba00f6077271a7a8346811fb5e486b7d376c8a0d54355",
+      "bytes": 367311
+    },
+    "qa/evidence/pdf_pages.jsonl": {
+      "sha256": "ea4bcb7f0ad955a5dec74451515154ad160ed398e728766fc453b4107b21d508",
+      "bytes": 293102
+    },
+    "qa/evidence/row_pdf_matches.jsonl": {
+      "sha256": "ab0e8493aa461d77ccf509c894c9f8a8d82e2583411fa3e270670f908009af13",
+      "bytes": 2996890
+    },
+    "qa/evidence/pdf_page_coverage.jsonl": {
+      "sha256": "ba9d75761901f7f5a3b86209ca0993a192690948be7b8879b66312f4598a15c3",
+      "bytes": 66179
+    },
+    "qa/evidence/duplicate_candidates.json": {
+      "sha256": "39df66e4ce10e2034f928e3906d6551acdcbe85377ee8b1ea09b785b4ffb0deb",
+      "bytes": 8293
+    }
+  }
+}

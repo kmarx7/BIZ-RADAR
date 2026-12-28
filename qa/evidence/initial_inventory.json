@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-28",
+  "git_status": {
+    "exit_code": 128,
+    "message": "not a git repository"
+  },
+  "package_json_exists": false,
+  "pnpm_available": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 186,
+      "sha256": "899620d1c6e206864e48f924cc948572790a172ed7deb09540c268d0c76f315d"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 4831,
+      "sha256": "41f110f09e0d55ae77aacdce22e8277dfa5d5926ecfc88b75a1aa8c3a721d5dc"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 375,
+      "sha256": "559c1b5029756e6ee51dde0020300d01676e7f42375ece1d202c41aba03e7fc5"
+    },
+    {
+      "path": "PHASE_0_EXECUTION.md",
+      "bytes": 3901,
+      "sha256": "785c60291b0ace8ba1be48d0711d035efcdb7b2689396ffd408e6d4fa43aa75b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3942,
+      "sha256": "2393963a871ba88d6bdde1f7f67bfbaced153719beb40ab0fb976d550ade614f"
+    },
+    {
+      "path": "data/manifests/sources.json",
+      "bytes": 1272,
+      "sha256": "a345711041f2e4edf25fa657f9b32c7897dd1305b673ea72d483e6386a4314d7"
+    },
+    {
+      "path": "data/raw/2027_startup_support_notice.pdf",
+      "bytes": 1191276,
+      "sha256": "beb60a677359235aee4be66d58179fabf88933a8191dc035e73b42fd6c29b54b"
+    },
+    {
+      "path": "data/raw/2027_startup_support_overview.xlsx",
+      "bytes": 122486,
+      "sha256": "463e47e22bb9bf823c3f0adb562b88bc531c9cb46806f1a14826db8d4f2be656"
+    },
+    {
+      "path": "docs/01_PRD.md",
+      "bytes": 6796,
+      "sha256": "6c1d77abed716f730366df0f6d25f4c4a9d47117d59a2d8cf5795caf597025d8"
+    },
+    {
+      "path": "docs/02_ARCHITECTURE.md",
+      "bytes": 3465,
+      "sha256": "6a8641da285046014c34a667196be10df38838975d43d11d11435544d5797618"
+    },
+    {
+      "path": "docs/03_DATA_MODEL.md",
+      "bytes": 9582,
+      "sha256": "7ee7cbab1a846e9d75bf1c678baf50a476d718f2457d913a0f53c39c742995fd"
+    },
+    {
+      "path": "docs/04_API_SPEC.md",
+      "bytes": 7262,
+      "sha256": "67cb8f6b5bd3b4db635a9144c561d7d475373482871fe83a3816e93fbf30807c"
+    },
+    {
+      "path": "docs/05_UI_UX_SPEC.md",
+      "bytes": 7253,
+      "sha256": "0971b7aa085b84532748fd0f8dd8d48359627ee9c6c7c7bb58d0af08c7a57581"
+    },
+    {
+      "path": "docs/06_AI_ENGINE.md",
+      "bytes": 5471,
+      "sha256": "7464290e791a40bc07e7a207371373631fbfebeceb733cb38d44fc86bfed7dab"
+    },
+    {
+      "path": "docs/07_CALENDAR_SPEC.md",
+      "bytes": 4489,
+      "sha256": "6d157ee85145d01d84649ccc27d2b1b695216d83c4ed25fff66878533e6963b4"
+    },
+    {
+      "path": "docs/08_ADMIN_SPEC.md",
+      "bytes": 2634,
+      "sha256": "2c78292c6cbda30f34052af1764ef4d3bbc4ca92a438e40eac21f98c211b199f"
+    },
+    {
+      "path": "docs/09_TEST_PLAN.md",
+      "bytes": 8233,
+      "sha256": "066d6bd83091c6786cf68bd138d3500b509398c7dee3f4909adf49dae98221ef"
+    },
+    {
+      "path": "docs/10_DEVELOPMENT_PLAN.md",
+      "bytes": 4521,
+      "sha256": "303ccd088ad7fa4c9f6ad835e99ba48da61a1c6add5da4a1a830973de079428a"
+    },
+    {
+      "path": "docs/11_DATA_MAPPING.md",
+      "bytes": 4048,
+      "sha256": "0e0bd4c7e5d42ac7506939692ec306aa791441f0b8e2a048a8188f46b76e8a88"
+    },
+    {
+      "path": "docs/12_SECURITY_SPEC.md",
+      "bytes": 2855,
+      "sha256": "c2348f281673e2437c34ded125a5e662b6373bd7a69f80517b802ab38ced0da3"
+    },
+    {
+      "path": "docs/13_NOTIFICATION_FUNDING.md",
+      "bytes": 1899,
+      "sha256": "2ddbdb08e59025000498c4ace5dc7747b0aa50afc4bf4d2ce4d7164e4d2e3fa1"
+    },
+    {
+      "path": "docs/14_DATA_VALIDATION_REPORT.md",
+      "bytes": 2322,
+      "sha256": "7802d46b890c6ad9c6111442d11199b9e11a6f0f33c4b4a02f015cc700b69eac"
+    },
+    {
+      "path": "docs/15_DECISIONS.md",
+      "bytes": 3924,
+      "sha256": "f703d496ba43d687807cf69f3024a9f556fbd5758ec142b65360dd823b877d50"
+    },
+    {
+      "path": "planning/work_packages.json",
+      "bytes": 8840,
+      "sha256": "28303abc4187be4adc2ee9cd10b9f40014a61ef5ed3f90730a53fb042fef70db"
+    },
+    {
+      "path": "qa/TEST_REPORT.md",
+      "bytes": 1555,
+      "sha256": "9b3e6ee1de5432174eb3bab332970408dca56588fd495cfbbe831e1c7afadfb0"
+    },
+    {
+      "path": "qa/validate_package.py",
+      "bytes": 2613,
+      "sha256": "b80ebdbae1e5dd90ad72981bd3737932af66bb625f619f1cdc8418bb2b83eab7"
+    },
+    {
+      "path": "reference/BIZ_RADAR_2027_사업기획서.docx",
+      "bytes": 211574,
+      "sha256": "a5e8a9ab493c2fee2cc6e87b679f3addd6398a574c595df961a7fc243a9ce3d9"
+    },
+    {
+      "path": "reference/BIZ_RADAR_UIUX_Prototype.html",
+      "bytes": 20123,
+      "sha256": "0816e8e5e860939ead35b78be7e8d0df1286fa6ba57351018567bc14e471f255"
+    }
+  ]
+}

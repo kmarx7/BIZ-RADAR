@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/kmarx7/BIZ-RADAR.git",
+  "branch": "phase0/reconciliation-design",
+  "user_authorized_push": true,
+  "feature_branch_policy": true,
+  "initial_remote_refs": [],
+  "status": "PREPARED_NOT_YET_PUSHED",
+  "force_push": false,
+  "merge": false,
+  "deployment": false,
+  "phase1_authorized": false
+}

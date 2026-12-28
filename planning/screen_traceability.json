@@ -1,0 +1,1382 @@
+{
+  "status": "proposed-not-approved",
+  "screens": [
+    {
+      "screenId": "U01",
+      "route": "/dashboard",
+      "interaction": "프로젝트·연도 및 공통 필터; KPI→목록, 월 차트→캘린더, 최근/마감/저장, 상세 drawer. 미정 마감은 —",
+      "phase": 1,
+      "workPackage": "WP-104",
+      "requirements": [
+        "DASH-001~010"
+      ],
+      "operationIds": [
+        "get_statistics",
+        "get_calendar_events"
+      ],
+      "tables": [
+        "announcements",
+        "official_events",
+        "applications"
+      ],
+      "tests": [
+        "T-012",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U02",
+      "route": "/login /signup",
+      "interaction": "이메일 인증·로그인·재설정, 필수 입력/오류/만료, redirect 허용경로",
+      "phase": 1,
+      "workPackage": "WP-101",
+      "requirements": [
+        "AUTH-001~005"
+      ],
+      "operationIds": [],
+      "tables": [
+        "profiles"
+      ],
+      "tests": [
+        "T-005",
+        "T-006",
+        "T-032",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "provider-managed-auth",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U03",
+      "route": "/settings/profile",
+      "interaction": "생년/거주/창업 이력, 사업자 연결 선택·미확인, 저장→재진단",
+      "phase": 1,
+      "workPackage": "WP-103",
+      "requirements": [
+        "PROF-001~005"
+      ],
+      "operationIds": [
+        "get_profile",
+        "patch_profile",
+        "post_founders",
+        "get_founders",
+        "post_businesses",
+        "get_businesses",
+        "get_funding_history",
+        "post_funding_history",
+        "delete_profile"
+      ],
+      "tables": [
+        "profiles",
+        "founder_profiles",
+        "businesses",
+        "funding_history"
+      ],
+      "tests": [
+        "T-007",
+        "T-032",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U04",
+      "route": "/projects",
+      "interaction": "프로젝트 카드, 신규/보관, 권한별 액션",
+      "phase": 1,
+      "workPackage": "WP-103",
+      "requirements": [
+        "PROJ-001~002"
+      ],
+      "operationIds": [
+        "get_projects",
+        "post_projects"
+      ],
+      "tables": [
+        "projects",
+        "project_members"
+      ],
+      "tests": [
+        "T-008",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U05",
+      "route": "/projects/:id",
+      "interaction": "세부 분야/수요/사업자 연결, 추천 후보 및 일정·신청 탭, 변경 stale",
+      "phase": 1,
+      "workPackage": "WP-103",
+      "requirements": [
+        "PROJ-001~002"
+      ],
+      "operationIds": [
+        "get_projects_id",
+        "patch_projects_id",
+        "delete_projects_id"
+      ],
+      "tables": [
+        "projects",
+        "project_versions",
+        "businesses"
+      ],
+      "tests": [
+        "T-008",
+        "T-021",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U06",
+      "route": "/programs",
+      "interaction": "검색 및 필터 drawer(지역/유형/업력/상태/기관/연도), sort/page, 저장·비교, URL 복원",
+      "phase": 1,
+      "workPackage": "WP-103",
+      "requirements": [
+        "PRG-001~007",
+        "PRG-010"
+      ],
+      "operationIds": [
+        "get_announcements",
+        "get_projects_id_bookmarks",
+        "post_projects_id_bookmarks"
+      ],
+      "tables": [
+        "programs",
+        "announcements",
+        "announcement_versions",
+        "bookmarks"
+      ],
+      "tests": [
+        "T-009",
+        "T-011",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U07",
+      "route": "/programs/:id",
+      "interaction": "개요/지원내용/조건/일정/서류/AI/출처/버전 탭, 예산 라벨, 프로젝트 선택 후 관심/진단/신청관리, 공식 링크",
+      "phase": 1,
+      "workPackage": "WP-103",
+      "requirements": [
+        "PRG-005~006",
+        "PRG-009"
+      ],
+      "operationIds": [
+        "get_announcements_id",
+        "get_announcements_id_versions",
+        "get_announcements_id_rules",
+        "get_announcements_id_documents"
+      ],
+      "tables": [
+        "announcement_versions",
+        "source_evidence",
+        "document_requirements"
+      ],
+      "tests": [
+        "T-010",
+        "T-019",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U08",
+      "route": "/calendar?view=year",
+      "interaction": "12개월, 월별 고유수, 예정/확정/상시/미정 구분, 월 클릭",
+      "phase": 1,
+      "workPackage": "WP-104",
+      "requirements": [
+        "CAL-001",
+        "CAL-006~010"
+      ],
+      "operationIds": [
+        "get_calendar_events",
+        "get_calendar_summary"
+      ],
+      "tables": [
+        "official_events",
+        "personal_events"
+      ],
+      "tests": [
+        "T-013",
+        "T-016",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U09",
+      "route": "/calendar?view=month",
+      "interaction": "실제 날짜 그리드+정확한 기간, 날짜 없는 예정 하단, prev/next/today",
+      "phase": 1,
+      "workPackage": "WP-104",
+      "requirements": [
+        "CAL-002",
+        "CAL-005~013"
+      ],
+      "operationIds": [
+        "get_calendar_events",
+        "post_calendar_personal_events"
+      ],
+      "tables": [
+        "official_events",
+        "personal_events"
+      ],
+      "tests": [
+        "T-014",
+        "T-017",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U10",
+      "route": "/calendar?view=week",
+      "interaction": "실제 월~일 날짜·시간, 마감/개인 업무, 개인 일정 폼",
+      "phase": 1,
+      "workPackage": "WP-104",
+      "requirements": [
+        "CAL-003",
+        "CAL-014"
+      ],
+      "operationIds": [
+        "get_calendar_events",
+        "post_calendar_personal_events"
+      ],
+      "tables": [
+        "official_events",
+        "personal_events"
+      ],
+      "tests": [
+        "T-015",
+        "T-017",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U11",
+      "route": "/calendar?view=timeline",
+      "interaction": "사업별 예정 점선/확정 실선; 월/범위 탐색, 리스트 탭",
+      "phase": 1,
+      "workPackage": "WP-104",
+      "requirements": [
+        "CAL-004~005"
+      ],
+      "operationIds": [
+        "get_calendar_events"
+      ],
+      "tables": [
+        "official_events",
+        "personal_events"
+      ],
+      "tests": [
+        "T-016",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U12",
+      "route": "/bookmarks",
+      "interaction": "선택 프로젝트 저장 목록·해제, 필터, 관심 등록 취소",
+      "phase": 1,
+      "workPackage": "WP-103",
+      "requirements": [
+        "PRG-007"
+      ],
+      "operationIds": [
+        "get_projects_id_bookmarks",
+        "post_projects_id_bookmarks"
+      ],
+      "tables": [
+        "bookmarks",
+        "announcements"
+      ],
+      "tests": [
+        "T-011",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U13",
+      "route": "/eligibility",
+      "interaction": "프로젝트+공고 선택, 조건별 PASS/FAIL/UNKNOWN/근거, 미입력 추가 안내, 재진단",
+      "phase": 1,
+      "workPackage": "WP-105",
+      "requirements": [
+        "ELG-001~012"
+      ],
+      "operationIds": [
+        "post_eligibility_evaluate",
+        "get_eligibility_results_id"
+      ],
+      "tables": [
+        "eligibility_rules",
+        "eligibility_results",
+        "project_versions",
+        "source_evidence"
+      ],
+      "tests": [
+        "T-019",
+        "T-020",
+        "T-021",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U14",
+      "route": "/applications",
+      "interaction": "칸반+키보드 select, 상태 전이 확인, 제출 사실 확인, 이력/서류 진입",
+      "phase": 1,
+      "workPackage": "WP-105",
+      "requirements": [
+        "APP-001~002"
+      ],
+      "operationIds": [
+        "get_applications",
+        "post_applications",
+        "patch_applications_id_status",
+        "get_applications_id_history",
+        "get_applications_id"
+      ],
+      "tables": [
+        "applications",
+        "application_history"
+      ],
+      "tests": [
+        "T-022",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U15",
+      "route": "/documents",
+      "interaction": "공고별 필수/선택/미확정, 체크·파일→준비율; 원문 변경 안내",
+      "phase": 1,
+      "workPackage": "WP-105",
+      "requirements": [
+        "APP-003~005"
+      ],
+      "operationIds": [
+        "get_applications_id_checklist",
+        "patch_checklist_items_id",
+        "post_documents",
+        "get_documents_id_download",
+        "post_applications_id_checklist_refresh",
+        "post_documents_id_complete"
+      ],
+      "tables": [
+        "checklist_items",
+        "documents",
+        "document_requirements"
+      ],
+      "tests": [
+        "T-023",
+        "T-032",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U16",
+      "route": "/recommendations",
+      "interaction": "AI 준비/실행/완료/실패, PASS/UNKNOWN 그룹, 기준별 점수·근거 및 정보 보완",
+      "phase": 2,
+      "workPackage": "WP-201",
+      "requirements": [
+        "AI-004~006"
+      ],
+      "operationIds": [
+        "post_recommendations_jobs",
+        "get_projects_id_recommendations"
+      ],
+      "tables": [
+        "recommendations",
+        "ai_runs",
+        "eligibility_results"
+      ],
+      "tests": [
+        "T-028",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "hidden",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U17",
+      "route": "/documents/analyze",
+      "interaction": "파일 선택·검사·동의→job 진행률/결과/미확인; 재시도",
+      "phase": 2,
+      "workPackage": "WP-201",
+      "requirements": [
+        "AI-003"
+      ],
+      "operationIds": [
+        "post_documents_analyze",
+        "get_documents_analysis_id"
+      ],
+      "tables": [
+        "documents",
+        "ai_runs"
+      ],
+      "tests": [
+        "T-027",
+        "T-032",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "hidden",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U18",
+      "route": "/programs/compare",
+      "interaction": "최대 4개 선택, 항목별 차이, NULL 명시, 제거",
+      "phase": 2,
+      "workPackage": "WP-202",
+      "requirements": [
+        "PRG-008"
+      ],
+      "operationIds": [
+        "get_announcements_id"
+      ],
+      "tables": [
+        "announcement_versions"
+      ],
+      "tests": [
+        "T-011",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "hidden",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U19",
+      "route": "/eligibility/conflicts",
+      "interaction": "기존 수혜 사업연도/협약/지원내용 비교, 원문 규칙 없으면 미확인",
+      "phase": 2,
+      "workPackage": "WP-202",
+      "requirements": [
+        "ELG-007"
+      ],
+      "operationIds": [
+        "get_projects_id_eligibility_conflicts"
+      ],
+      "tables": [
+        "funding_history",
+        "eligibility_rules"
+      ],
+      "tests": [
+        "T-020",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "hidden",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U20",
+      "route": "/notifications",
+      "interaction": "읽음/필터/설정, 원문변경 diff, 마감 링크",
+      "phase": 2,
+      "workPackage": "WP-202",
+      "requirements": [
+        "NOTIF-001~004"
+      ],
+      "operationIds": [
+        "get_notifications",
+        "get_notification_preferences",
+        "patch_notification_preferences"
+      ],
+      "tables": [
+        "notifications",
+        "notification_preferences"
+      ],
+      "tests": [
+        "T-029",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "hidden",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U21",
+      "route": "/funding",
+      "interaction": "협약금/집행/잔액, 비목별 등록/수정, 검증되지 않은 합계 금지",
+      "phase": 3,
+      "workPackage": "WP-301",
+      "requirements": [
+        "FUND-001~002"
+      ],
+      "operationIds": [
+        "get_funding_history",
+        "post_funding_history",
+        "get_expenses",
+        "post_expenses"
+      ],
+      "tables": [
+        "funding_history",
+        "expenses"
+      ],
+      "tests": [
+        "T-030",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "hidden",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U22",
+      "route": "/funding/evidence",
+      "interaction": "증빙 검색·파일 검사·집행 연결; 다운로드 권한",
+      "phase": 3,
+      "workPackage": "WP-301",
+      "requirements": [
+        "FUND-003"
+      ],
+      "operationIds": [
+        "post_documents",
+        "get_expenses",
+        "post_expenses"
+      ],
+      "tables": [
+        "documents",
+        "expenses"
+      ],
+      "tests": [
+        "T-030",
+        "T-032",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "hidden",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U23",
+      "route": "/funding/reports",
+      "interaction": "기간 및 성과지표, 정산 초안/누락 증빙, 내보내기",
+      "phase": 3,
+      "workPackage": "WP-301",
+      "requirements": [
+        "FUND-004"
+      ],
+      "operationIds": [
+        "get_funding_reports"
+      ],
+      "tables": [
+        "funding_history",
+        "expenses"
+      ],
+      "tests": [
+        "T-030",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "hidden",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "U24",
+      "route": "/settings",
+      "interaction": "계정·알림·환경설정, 탈퇴/내보내기 확인; 외부 연동 확장",
+      "phase": 1,
+      "workPackage": "WP-103",
+      "requirements": [
+        "AUTH-004",
+        "PROF-005"
+      ],
+      "operationIds": [
+        "get_profile",
+        "patch_profile",
+        "delete_profile",
+        "post_profile_exports"
+      ],
+      "tables": [
+        "profiles"
+      ],
+      "tests": [
+        "T-005",
+        "T-007",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A01",
+      "route": "/admin",
+      "interaction": "검수대기·게시·오류 KPI, 작업 queue drill-down",
+      "phase": 1,
+      "workPackage": "WP-102",
+      "requirements": [
+        "ADM-001"
+      ],
+      "operationIds": [
+        "get_admin_dashboard"
+      ],
+      "tables": [
+        "review_queue",
+        "ingestion_jobs"
+      ],
+      "tests": [
+        "T-024",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A02",
+      "route": "/admin/users",
+      "interaction": "회원/역할 검색, 역할 변경 시 S 확인·감사. 비공개 문서 없음",
+      "phase": 1,
+      "workPackage": "WP-101",
+      "requirements": [
+        "ADM-002"
+      ],
+      "operationIds": [
+        "get_admin_users_id_roles",
+        "patch_admin_users_id_roles",
+        "get_admin_users"
+      ],
+      "tables": [
+        "user_roles",
+        "audit_logs"
+      ],
+      "tests": [
+        "T-006",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A03",
+      "route": "/admin/programs",
+      "interaction": "사업마스터 목록·편집·연결 공고, 중복 경고",
+      "phase": 1,
+      "workPackage": "WP-102",
+      "requirements": [
+        "ADM-003"
+      ],
+      "operationIds": [
+        "get_admin_programs",
+        "post_admin_programs"
+      ],
+      "tables": [
+        "programs",
+        "organizations"
+      ],
+      "tests": [
+        "T-024",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A04",
+      "route": "/admin/announcements",
+      "interaction": "공고 버전/초안/게시, source evidence, 정정",
+      "phase": 1,
+      "workPackage": "WP-102",
+      "requirements": [
+        "ADM-004"
+      ],
+      "operationIds": [
+        "get_admin_announcements",
+        "post_admin_announcements",
+        "post_admin_announcements_id_publish",
+        "post_admin_announcements_id_unpublish"
+      ],
+      "tables": [
+        "announcements",
+        "announcement_versions",
+        "audit_logs"
+      ],
+      "tests": [
+        "T-024",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A05",
+      "route": "/admin/imports",
+      "interaction": "xlsx/csv/pdf 등록, dry-run·행/오류 summary, 검수큐 생성",
+      "phase": 1,
+      "workPackage": "WP-102",
+      "requirements": [
+        "ADM-005"
+      ],
+      "operationIds": [
+        "post_admin_imports",
+        "get_admin_imports_id"
+      ],
+      "tables": [
+        "source_documents",
+        "ingestion_jobs",
+        "review_queue"
+      ],
+      "tests": [
+        "T-025",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A06",
+      "route": "/admin/ingestion",
+      "interaction": "job status/error/retry, 수집 허용 범위, 일정 설정 P1",
+      "phase": 1,
+      "workPackage": "WP-102",
+      "requirements": [
+        "ADM-006"
+      ],
+      "operationIds": [
+        "get_admin_ingestion_jobs",
+        "post_admin_imports_id_retry"
+      ],
+      "tables": [
+        "ingestion_jobs"
+      ],
+      "tests": [
+        "T-025",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A07",
+      "route": "/admin/reviews",
+      "interaction": "좌 원문(페이지/셀) 우 추출값·검수/수정/반려/승인; 승인과 게시 분리",
+      "phase": 1,
+      "workPackage": "WP-102",
+      "requirements": [
+        "ADM-007"
+      ],
+      "operationIds": [
+        "get_admin_reviews",
+        "patch_admin_reviews_id",
+        "post_admin_reviews_id_approve"
+      ],
+      "tables": [
+        "review_queue",
+        "source_evidence"
+      ],
+      "tests": [
+        "T-026",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A08",
+      "route": "/admin/rules",
+      "interaction": "조건 빌더(AND/OR/NOT), 기준일/근거, preview 진단, version draft",
+      "phase": 1,
+      "workPackage": "WP-102",
+      "requirements": [
+        "ADM-008"
+      ],
+      "operationIds": [
+        "get_admin_rules",
+        "post_admin_rules",
+        "patch_admin_rules_id"
+      ],
+      "tables": [
+        "eligibility_rules",
+        "source_evidence"
+      ],
+      "tests": [
+        "T-026",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A09",
+      "route": "/admin/versions",
+      "interaction": "구/신 값 두 열·변경 강조, 공고·일정 영향",
+      "phase": 1,
+      "workPackage": "WP-102",
+      "requirements": [
+        "ADM-009"
+      ],
+      "operationIds": [
+        "get_admin_announcements_id_versions"
+      ],
+      "tables": [
+        "announcement_versions",
+        "audit_logs"
+      ],
+      "tests": [
+        "T-026",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A10",
+      "route": "/admin/duplicates",
+      "interaction": "후보 이유/원문/참조 영향/병합 승인·undo 계획",
+      "phase": 1,
+      "workPackage": "WP-102",
+      "requirements": [
+        "ADM-010"
+      ],
+      "operationIds": [
+        "get_admin_duplicates",
+        "post_admin_duplicates_id_resolutions"
+      ],
+      "tables": [
+        "programs",
+        "announcements",
+        "review_queue"
+      ],
+      "tests": [
+        "T-025",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "visible-only-implemented-actions",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A11",
+      "route": "/admin/notifications",
+      "interaction": "큐·발송·실패/재시도, dedupe, 발송 승인",
+      "phase": 2,
+      "workPackage": "WP-202",
+      "requirements": [
+        "ADM-011"
+      ],
+      "operationIds": [],
+      "tables": [
+        "notifications"
+      ],
+      "tests": [
+        "T-029",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "admin-notification-api-pending-phase2",
+      "phase1Policy": "hidden",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    },
+    {
+      "screenId": "A12",
+      "route": "/admin/analytics",
+      "interaction": "기간/이벤트 통계, 개인식별 없는 집계, export",
+      "phase": 2,
+      "workPackage": "WP-202",
+      "requirements": [
+        "ADM-012"
+      ],
+      "operationIds": [
+        "get_admin_analytics"
+      ],
+      "tables": [
+        "audit_logs"
+      ],
+      "tests": [
+        "T-031",
+        "T-033",
+        "T-034",
+        "T-036"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "unauthorized",
+        "stale",
+        "offline",
+        "mutation_pending",
+        "conflict"
+      ],
+      "contractStatus": "proposed",
+      "phase1Policy": "hidden",
+      "prototypeRuntimeEvidence": "qa/evidence/prototype_36_1440.json"
+    }
+  ]
+}

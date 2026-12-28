@@ -1,0 +1,13 @@
+BIZ RADAR UI/UX
+◉ BIZ RADAR
+FUNDING INTELLIGENCE
+사용자
+관리자
+메뉴
+전체 프로젝트
+SOMSSI
+CITY COLLECTION
+새물풀
+YOUP
+디자인 검토용 프로토타입 · 예시 데이터만 사용 · 실제 신청, AI 분석, 서버 저장 및 관리자 게시 기능 없음
+BIZ RADAR / UI DESIGN v1.0 · 2027 통합공고 기반 · 미확정 일정은 날짜로 변환하지 않음

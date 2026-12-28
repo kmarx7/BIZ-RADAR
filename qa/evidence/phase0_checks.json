@@ -1,0 +1,195 @@
+{
+  "executedAt": "2026-12-28T14:07:02.959294+00:00",
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:12:32) [Clang 20.1.8 ]",
+  "command": "python3 qa/verify_phase0.py",
+  "exitCode": 0,
+  "checks": [
+    {
+      "name": "analyzer second run exit 0",
+      "status": "PASS"
+    },
+    {
+      "name": "contract generator second run exit 0",
+      "status": "PASS"
+    },
+    {
+      "name": "deterministic data/evidence/contracts output bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "all 4 source hashes and sizes unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "every physical row has one unique trace ID",
+      "status": "PASS"
+    },
+    {
+      "name": "all physical row classes known",
+      "status": "PASS"
+    },
+    {
+      "name": "20 headers/sections + 522 numbered + 7 continuation = 549",
+      "status": "PASS"
+    },
+    {
+      "name": "program/announcement/source references exist",
+      "status": "PASS"
+    },
+    {
+      "name": "raw to derived links reversible",
+      "status": "PASS"
+    },
+    {
+      "name": "program and announcement IDs unique",
+      "status": "PASS"
+    },
+    {
+      "name": "all issue IDs unique and source row refs valid",
+      "status": "PASS"
+    },
+    {
+      "name": "no approval/published/rules-complete manufactured",
+      "status": "PASS"
+    },
+    {
+      "name": "every nonempty textual field located in matched PDF page",
+      "status": "PASS"
+    },
+    {
+      "name": "all PDF pages inventoried and all detail pages linked",
+      "status": "PASS"
+    },
+    {
+      "name": "all source cells have explicit addresses and merge provenance",
+      "status": "PASS"
+    },
+    {
+      "name": "Decimal scopes: 4221/4411 eok to KRW",
+      "status": "PASS"
+    },
+    {
+      "name": "Decimal zero/dash/nonbudget distinct",
+      "status": "PASS"
+    },
+    {
+      "name": "Decimal fraction source 0.528 eok exact",
+      "status": "PASS"
+    },
+    {
+      "name": "cross-year month preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "alternative month semantics preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "month range never exact date",
+      "status": "PASS"
+    },
+    {
+      "name": "conditional rolling/uncertain month retained",
+      "status": "PASS"
+    },
+    {
+      "name": "exact annual literal is not confirmed application",
+      "status": "PASS"
+    },
+    {
+      "name": "all annual events exclude D-Day/ICS and exact timestamps",
+      "status": "PASS"
+    },
+    {
+      "name": "4 Boost calls share 1 budget aggregation anchor",
+      "status": "PASS"
+    },
+    {
+      "name": "3 Daejeon calls preserve 3 distinct recruitment budgets",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-000 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-101 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-102 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-103 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-104 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-105 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-106 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-201 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-202 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-203 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-301 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "WP-401 acyclic dependencies defined earlier",
+      "status": "PASS"
+    },
+    {
+      "name": "36 screen IDs unique + valid operation references",
+      "status": "PASS"
+    },
+    {
+      "name": "screen DB table refs exist in base design",
+      "status": "PASS"
+    },
+    {
+      "name": "screen test and WP refs exist",
+      "status": "PASS"
+    },
+    {
+      "name": "no Phase 1 app or migration generated",
+      "status": "PASS"
+    }
+  ],
+  "checkedArtifacts": {
+    "data/staging/raw_rows.jsonl": "13527d23d37465efebd2fb64d2931f63cdb7f73f2ecbaa211522319d24d12a6e",
+    "data/validated/programs.jsonl": "c5c7d6f8f71898ab29adb8a915d03096d177dc38069b53cafb9b588915c2fefe",
+    "data/validated/announcements.jsonl": "e963eb0154de28a48a12f6f11b0ec85204b713f6652ae544519587f5236aa502",
+    "data/rejected/issues.jsonl": "18f1ad75e411874f228ba00f6077271a7a8346811fb5e486b7d376c8a0d54355",
+    "qa/evidence/pdf_pages.jsonl": "ea4bcb7f0ad955a5dec74451515154ad160ed398e728766fc453b4107b21d508",
+    "qa/evidence/row_pdf_matches.jsonl": "ab0e8493aa461d77ccf509c894c9f8a8d82e2583411fa3e270670f908009af13",
+    "qa/evidence/pdf_page_coverage.jsonl": "ba9d75761901f7f5a3b86209ca0993a192690948be7b8879b66312f4598a15c3",
+    "qa/evidence/duplicate_candidates.json": "39df66e4ce10e2034f928e3906d6551acdcbe85377ee8b1ea09b785b4ffb0deb",
+    "data/manifests/reconciliation.json": "80d8545b3ec3b9ea01efb182d83131a39d4eae66c494eeb11758a69cc10eeeca",
+    "planning/api_contract.openapi.json": "82e2a85580c3e1bb36c4a693af6241d4f81884d050a90d086e02be9f612e5042",
+    "planning/screen_traceability.json": "f934a594a79670675a19f4fda944f9fe737b36a6c75060246b08098b81492588"
+  },
+  "offlineAssertions": "PASS",
+  "gate": "BLOCKED_PENDING_REVIEW",
+  "businessReconciliation": "UNRESOLVED",
+  "humanSourceReview": "NOT_COMPLETE",
+  "applicationTests": "NOT_RUN",
+  "phase1Authorized": false
+}

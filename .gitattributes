@@ -1,0 +1,2 @@
+# Extracted source text preserves source spacing; do not rewrite evidence.
+qa/evidence/*.txt -whitespace

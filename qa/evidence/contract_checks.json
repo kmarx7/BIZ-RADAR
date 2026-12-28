@@ -1,0 +1,1586 @@
+{
+  "executedAt": "2026-12-28T14:07:49.731353+00:00",
+  "command": "python3 qa/validate_contracts.py",
+  "exitCode": 0,
+  "assertions": 392,
+  "checks": [
+    {
+      "name": "OpenAPI declared 3.1.0",
+      "status": "PASS"
+    },
+    {
+      "name": "component JSON Schema structure valid",
+      "status": "PASS"
+    },
+    {
+      "name": "all local schema references resolve",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /programs",
+      "status": "PASS"
+    },
+    {
+      "name": "get /programs path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /programs error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /announcements",
+      "status": "PASS"
+    },
+    {
+      "name": "get /announcements path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /announcements error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /announcements/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /announcements/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /announcements/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /announcements/{id}/versions",
+      "status": "PASS"
+    },
+    {
+      "name": "get /announcements/{id}/versions path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /announcements/{id}/versions error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /announcements/{id}/rules",
+      "status": "PASS"
+    },
+    {
+      "name": "get /announcements/{id}/rules path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /announcements/{id}/rules error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /announcements/{id}/documents",
+      "status": "PASS"
+    },
+    {
+      "name": "get /announcements/{id}/documents path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /announcements/{id}/documents error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /statistics",
+      "status": "PASS"
+    },
+    {
+      "name": "get /statistics path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /statistics error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /calendar/events",
+      "status": "PASS"
+    },
+    {
+      "name": "get /calendar/events path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /calendar/events error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /calendar/summary",
+      "status": "PASS"
+    },
+    {
+      "name": "get /calendar/summary path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /calendar/summary error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /calendar/personal-events",
+      "status": "PASS"
+    },
+    {
+      "name": "post /calendar/personal-events path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /calendar/personal-events error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /calendar/personal-events/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /calendar/personal-events/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /calendar/personal-events/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /calendar/personal-events/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /calendar/personal-events/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /calendar/personal-events/{id} 204 has no content",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /calendar/export",
+      "status": "PASS"
+    },
+    {
+      "name": "get /calendar/export path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /calendar/export error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /profile",
+      "status": "PASS"
+    },
+    {
+      "name": "get /profile path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /profile error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /profile path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /profile error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /profile path params",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /profile error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /founders",
+      "status": "PASS"
+    },
+    {
+      "name": "post /founders path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /founders error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "get /founders path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /founders error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /founders/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /founders/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /founders/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /founders/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /founders/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /businesses",
+      "status": "PASS"
+    },
+    {
+      "name": "post /businesses path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /businesses error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "get /businesses path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /businesses error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /businesses/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /businesses/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /businesses/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /businesses/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /businesses/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /projects",
+      "status": "PASS"
+    },
+    {
+      "name": "get /projects path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /projects error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "post /projects path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /projects error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /projects/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /projects/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /projects/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /projects/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /projects/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /projects/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /projects/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /projects/{id}/bookmarks",
+      "status": "PASS"
+    },
+    {
+      "name": "get /projects/{id}/bookmarks path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /projects/{id}/bookmarks error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "post /projects/{id}/bookmarks path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /projects/{id}/bookmarks error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /projects/{id}/bookmarks/{announcementId}",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /projects/{id}/bookmarks/{announcementId} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /projects/{id}/bookmarks/{announcementId} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /projects/{id}/bookmarks/{announcementId} 204 has no content",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /eligibility/evaluate",
+      "status": "PASS"
+    },
+    {
+      "name": "post /eligibility/evaluate path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /eligibility/evaluate error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /eligibility/results/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /eligibility/results/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /eligibility/results/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /recommendations/jobs",
+      "status": "PASS"
+    },
+    {
+      "name": "post /recommendations/jobs path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /recommendations/jobs error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /recommendations/jobs/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /recommendations/jobs/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /recommendations/jobs/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /projects/{id}/recommendations",
+      "status": "PASS"
+    },
+    {
+      "name": "get /projects/{id}/recommendations path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /projects/{id}/recommendations error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /documents/analyze",
+      "status": "PASS"
+    },
+    {
+      "name": "post /documents/analyze path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /documents/analyze error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /documents/analysis/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /documents/analysis/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /documents/analysis/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /applications",
+      "status": "PASS"
+    },
+    {
+      "name": "get /applications path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /applications error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "post /applications path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /applications error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /applications/{id}/status",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /applications/{id}/status path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /applications/{id}/status error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /applications/{id}/history",
+      "status": "PASS"
+    },
+    {
+      "name": "get /applications/{id}/history path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /applications/{id}/history error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /applications/{id}/checklist",
+      "status": "PASS"
+    },
+    {
+      "name": "get /applications/{id}/checklist path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /applications/{id}/checklist error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /checklist-items/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /checklist-items/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /checklist-items/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /documents",
+      "status": "PASS"
+    },
+    {
+      "name": "post /documents path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /documents error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /documents/{id}/download",
+      "status": "PASS"
+    },
+    {
+      "name": "get /documents/{id}/download path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /documents/{id}/download error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /funding-history",
+      "status": "PASS"
+    },
+    {
+      "name": "get /funding-history path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /funding-history error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "post /funding-history path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /funding-history error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /funding-history/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /funding-history/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /funding-history/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /funding-history/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /funding-history/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/dashboard",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/dashboard path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/dashboard error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/imports",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/imports path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/imports error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/imports/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/imports/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/imports/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/programs",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/programs path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/programs error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/programs path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/programs error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/programs/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/programs/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/programs/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /admin/programs/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /admin/programs/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/announcements",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/announcements path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/announcements error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/announcements path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/announcements error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/announcements/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/announcements/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/announcements/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /admin/announcements/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /admin/announcements/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/reviews",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/reviews path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/reviews error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/reviews/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /admin/reviews/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /admin/reviews/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/reviews/{id}/approve",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/reviews/{id}/approve path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/reviews/{id}/approve error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/announcements/{id}/publish",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/announcements/{id}/publish path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/announcements/{id}/publish error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/announcements/{id}/unpublish",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/announcements/{id}/unpublish path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/announcements/{id}/unpublish error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/audit-logs",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/audit-logs path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/audit-logs error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/ingestion-jobs",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/ingestion-jobs path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/ingestion-jobs error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/users/{id}/roles",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/users/{id}/roles path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/users/{id}/roles error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /admin/users/{id}/roles path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /admin/users/{id}/roles error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /notifications",
+      "status": "PASS"
+    },
+    {
+      "name": "get /notifications path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /notifications error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /notifications/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /notifications/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /notifications/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /notifications/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /notifications/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /notification-preferences",
+      "status": "PASS"
+    },
+    {
+      "name": "get /notification-preferences path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /notification-preferences error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /notification-preferences path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /notification-preferences error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /expenses",
+      "status": "PASS"
+    },
+    {
+      "name": "get /expenses path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /expenses error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "post /expenses path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /expenses error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /expenses/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /expenses/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /expenses/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /expenses/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /expenses/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /funding/reports",
+      "status": "PASS"
+    },
+    {
+      "name": "get /funding/reports path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /funding/reports error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /profile/exports",
+      "status": "PASS"
+    },
+    {
+      "name": "post /profile/exports path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /profile/exports error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /profile/exports/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /profile/exports/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /profile/exports/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /applications/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "get /applications/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /applications/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /applications/{id}/checklist-refresh",
+      "status": "PASS"
+    },
+    {
+      "name": "post /applications/{id}/checklist-refresh path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /applications/{id}/checklist-refresh error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /documents/{id}/complete",
+      "status": "PASS"
+    },
+    {
+      "name": "post /documents/{id}/complete path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /documents/{id}/complete error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /documents/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /documents/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /documents/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "delete /documents/{id} 204 has no content",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/users",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/users path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/users error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/rules",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/rules path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/rules error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/rules path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/rules error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/rules/{id}",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /admin/rules/{id} path params",
+      "status": "PASS"
+    },
+    {
+      "name": "patch /admin/rules/{id} error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/announcements/{id}/versions",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/announcements/{id}/versions path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/announcements/{id}/versions error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/duplicates",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/duplicates path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/duplicates error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/duplicates/{id}/resolutions",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/duplicates/{id}/resolutions path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/duplicates/{id}/resolutions error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/imports/{id}/retry",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/imports/{id}/retry path params",
+      "status": "PASS"
+    },
+    {
+      "name": "post /admin/imports/{id}/retry error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /admin/analytics",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/analytics path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /admin/analytics error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "path expanded /projects/{id}/eligibility-conflicts",
+      "status": "PASS"
+    },
+    {
+      "name": "get /projects/{id}/eligibility-conflicts path params",
+      "status": "PASS"
+    },
+    {
+      "name": "get /projects/{id}/eligibility-conflicts error schema and authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "97 unique operation IDs",
+      "status": "PASS"
+    },
+    {
+      "name": "all 36 design screens traced",
+      "status": "PASS"
+    },
+    {
+      "name": "all 36 original prototype IDs correspond",
+      "status": "PASS"
+    },
+    {
+      "name": "U01 requirement DASH-001~010",
+      "status": "PASS"
+    },
+    {
+      "name": "U01 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U01 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U02 requirement AUTH-001~005",
+      "status": "PASS"
+    },
+    {
+      "name": "U02 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U02 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U03 requirement PROF-001~005",
+      "status": "PASS"
+    },
+    {
+      "name": "U03 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U03 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U04 requirement PROJ-001~002",
+      "status": "PASS"
+    },
+    {
+      "name": "U04 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U04 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U05 requirement PROJ-001~002",
+      "status": "PASS"
+    },
+    {
+      "name": "U05 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U05 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U06 requirement PRG-001~007",
+      "status": "PASS"
+    },
+    {
+      "name": "U06 requirement PRG-010",
+      "status": "PASS"
+    },
+    {
+      "name": "U06 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U06 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U07 requirement PRG-005~006",
+      "status": "PASS"
+    },
+    {
+      "name": "U07 requirement PRG-009",
+      "status": "PASS"
+    },
+    {
+      "name": "U07 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U07 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U08 requirement CAL-001",
+      "status": "PASS"
+    },
+    {
+      "name": "U08 requirement CAL-006~010",
+      "status": "PASS"
+    },
+    {
+      "name": "U08 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U08 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U09 requirement CAL-002",
+      "status": "PASS"
+    },
+    {
+      "name": "U09 requirement CAL-005~013",
+      "status": "PASS"
+    },
+    {
+      "name": "U09 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U09 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U10 requirement CAL-003",
+      "status": "PASS"
+    },
+    {
+      "name": "U10 requirement CAL-014",
+      "status": "PASS"
+    },
+    {
+      "name": "U10 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U10 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U11 requirement CAL-004~005",
+      "status": "PASS"
+    },
+    {
+      "name": "U11 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U11 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U12 requirement PRG-007",
+      "status": "PASS"
+    },
+    {
+      "name": "U12 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U12 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U13 requirement ELG-001~012",
+      "status": "PASS"
+    },
+    {
+      "name": "U13 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U13 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U14 requirement APP-001~002",
+      "status": "PASS"
+    },
+    {
+      "name": "U14 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U14 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U15 requirement APP-003~005",
+      "status": "PASS"
+    },
+    {
+      "name": "U15 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U15 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U16 requirement AI-004~006",
+      "status": "PASS"
+    },
+    {
+      "name": "U16 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U16 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U17 requirement AI-003",
+      "status": "PASS"
+    },
+    {
+      "name": "U17 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U17 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U18 requirement PRG-008",
+      "status": "PASS"
+    },
+    {
+      "name": "U18 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U18 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U19 requirement ELG-007",
+      "status": "PASS"
+    },
+    {
+      "name": "U19 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U19 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U20 requirement NOTIF-001~004",
+      "status": "PASS"
+    },
+    {
+      "name": "U20 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U20 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U21 requirement FUND-001~002",
+      "status": "PASS"
+    },
+    {
+      "name": "U21 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U21 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U22 requirement FUND-003",
+      "status": "PASS"
+    },
+    {
+      "name": "U22 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U22 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U23 requirement FUND-004",
+      "status": "PASS"
+    },
+    {
+      "name": "U23 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U23 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "U24 requirement AUTH-004",
+      "status": "PASS"
+    },
+    {
+      "name": "U24 requirement PROF-005",
+      "status": "PASS"
+    },
+    {
+      "name": "U24 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "U24 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A01 requirement ADM-001",
+      "status": "PASS"
+    },
+    {
+      "name": "A01 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A01 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A02 requirement ADM-002",
+      "status": "PASS"
+    },
+    {
+      "name": "A02 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A02 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A03 requirement ADM-003",
+      "status": "PASS"
+    },
+    {
+      "name": "A03 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A03 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A04 requirement ADM-004",
+      "status": "PASS"
+    },
+    {
+      "name": "A04 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A04 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A05 requirement ADM-005",
+      "status": "PASS"
+    },
+    {
+      "name": "A05 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A05 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A06 requirement ADM-006",
+      "status": "PASS"
+    },
+    {
+      "name": "A06 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A06 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A07 requirement ADM-007",
+      "status": "PASS"
+    },
+    {
+      "name": "A07 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A07 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A08 requirement ADM-008",
+      "status": "PASS"
+    },
+    {
+      "name": "A08 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A08 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A09 requirement ADM-009",
+      "status": "PASS"
+    },
+    {
+      "name": "A09 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A09 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A10 requirement ADM-010",
+      "status": "PASS"
+    },
+    {
+      "name": "A10 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A10 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A11 requirement ADM-011",
+      "status": "PASS"
+    },
+    {
+      "name": "A11 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A11 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "A12 requirement ADM-012",
+      "status": "PASS"
+    },
+    {
+      "name": "A12 common states",
+      "status": "PASS"
+    },
+    {
+      "name": "A12 valid operation refs",
+      "status": "PASS"
+    },
+    {
+      "name": "AGENTS.md unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "PHASE_0_EXECUTION.md unchanged",
+      "status": "PASS"
+    }
+  ],
+  "limits": [
+    "strict entity schemas incomplete",
+    "no OpenAPI provider/runtime validation",
+    "no SQL/RLS execution",
+    "36-screen auth/async/accessibility functionality unimplemented"
+  ],
+  "unicodeNfdPaths": [
+    "reference/BIZ_RADAR_2027_사업기획서.docx"
+  ],
+  "gate": "BLOCKED_PENDING_REVIEW"
+}

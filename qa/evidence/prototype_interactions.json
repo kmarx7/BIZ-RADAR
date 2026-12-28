@@ -1,0 +1,11 @@
+{
+  "scope": "local prototype session only; no server/data mutation",
+  "observed": {
+    "crossProjectBookmarkRows": 1,
+    "checklistText": "공통 예시 서류 신청서 사업계획서 대표자 이력서 사업자등록 증빙 시장조사 자료시안 준비율 0% · 실제 필수서류 미확정",
+    "passwordType": "text",
+    "weekHeading": "2월 1주 · 주간 보기 시안",
+    "drawerRole": null,
+    "prototypeDataRows": 9
+  }
+}

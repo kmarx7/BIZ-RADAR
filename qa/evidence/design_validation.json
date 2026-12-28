@@ -1,0 +1,56 @@
+{
+  "operations": 97,
+  "screens": 36,
+  "screenOperationReferenceIntegrity": true,
+  "normalTextContrastChecks": [
+    {
+      "color": "#172B42",
+      "background": "#FFFFFF",
+      "ratio": 14.377,
+      "normalText4_5": true
+    },
+    {
+      "color": "#426E9E",
+      "background": "#FFFFFF",
+      "ratio": 5.309,
+      "normalText4_5": true
+    },
+    {
+      "color": "#328D82",
+      "background": "#FFFFFF",
+      "ratio": 3.986,
+      "normalText4_5": false
+    },
+    {
+      "color": "#B08A43",
+      "background": "#FFFFFF",
+      "ratio": 3.2,
+      "normalText4_5": false
+    },
+    {
+      "color": "#C74B50",
+      "background": "#FFFFFF",
+      "ratio": 4.615,
+      "normalText4_5": true
+    },
+    {
+      "color": "#8B75B2",
+      "background": "#FFFFFF",
+      "ratio": 3.973,
+      "normalText4_5": false
+    },
+    {
+      "color": "#718398",
+      "background": "#FFFFFF",
+      "ratio": 3.887,
+      "normalText4_5": false
+    }
+  ],
+  "semanticApiValidation": "not_complete",
+  "pending": [
+    "route-specific strict request and entity response schemas",
+    "provider auth/cookie/CSRF approval",
+    "A11 admin queue API phase2",
+    "privacy/file policy numbers"
+  ]
+}

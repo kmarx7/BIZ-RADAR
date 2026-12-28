@@ -1,0 +1,191 @@
+{
+  "observed": {
+    "physicalRows": 549,
+    "numberedRows": 522,
+    "announcementCandidates": 508,
+    "publishablePrograms": 0,
+    "publishableAnnouncements": 0,
+    "matchedTitleRows": 527,
+    "titleRows": 527,
+    "pdfPages": 131,
+    "detailPagesWithoutTitleMatch": [],
+    "fieldTextMatches": 5708,
+    "fieldComparisons": 5708,
+    "markerOnlyFields": 506,
+    "issueCount": 610,
+    "issueCodes": {
+      "INDIVIDUAL_NOTICE_REVIEW_REQUIRED": 508,
+      "CROSS_YEAR_LITERAL": 26,
+      "APPLICANT_INSTITUTION": 7,
+      "NO_NOTICE_STYLE_CONFLICT": 1,
+      "SCHEDULE_UNKNOWN": 29,
+      "MULTI_NOTICE_SCOPE_CANDIDATE": 4,
+      "TARGET_CONTINUATION": 2,
+      "SECTION_COUNT_MISMATCH": 1,
+      "NAME_DUPLICATE_CANDIDATE": 27,
+      "COUNT_PROGRAMS": 1,
+      "COUNT_RECRUIT_PROGRAMS": 1,
+      "COUNT_ANNOUNCEMENTS": 1,
+      "BUDGET_SUM_SCOPE": 1,
+      "OFFICIAL_ACCESS_UNVERIFIED": 1
+    },
+    "duplicateNameGroups": 11
+  },
+  "sheets": [
+    {
+      "sheet": "중앙부처",
+      "rows": 122,
+      "columns": 11,
+      "rowClasses": {
+        "header": 2,
+        "section": 8,
+        "numbered": 110,
+        "announcement_candidates": 102,
+        "explicit_no_current_year_notice": 1,
+        "no_recruit_gray_corroborated": 7,
+        "target_continuation": 2
+      },
+      "ordinalResetRows": [
+        21,
+        54,
+        65,
+        79,
+        83,
+        95,
+        109
+      ],
+      "sections": {
+        "◇ 예비창업자 발굴 및 창업문화 확산 (16건)": 16,
+        "◇ 단계별 창업기업 성장 지원 (30건)": 30,
+        "◇ 기술기반 창업촉진 및 스케일업 촉진 (10건)": 10,
+        "◇ 지역창업 활성화 (13건)": 13,
+        "◇ 재도전 및 재창업 촉진 (3건)": 3,
+        "◇ 대상·분야별 특화창업 활성화 (11건)": 11,
+        "◇ 창업기업 글로벌 진출 촉진 (13건)": 13,
+        "◇ 금융 지원(자금, 보증 등) 및 R&D (14건)": 14
+      },
+      "mergedRanges": [
+        "A108:K108",
+        "A20:K20",
+        "A39:A41",
+        "A3:K3",
+        "A53:K53",
+        "A64:K64",
+        "A78:K78",
+        "A82:K82",
+        "A94:K94",
+        "B39:B41",
+        "C39:C41",
+        "D39:D41",
+        "E39:E41",
+        "G39:G41",
+        "H39:H41",
+        "I39:I41",
+        "J39:J41",
+        "K39:K41"
+      ],
+      "sourceCellBudgetSumsKrw": {
+        "recruitment": 3622086000000,
+        "total": 4512374000000
+      },
+      "budgetKindCounts": {
+        "recruitment": {
+          "amount": 91,
+          "zero": 5,
+          "unknown": 14
+        },
+        "total": {
+          "amount": 103,
+          "non_budget": 7
+        }
+      },
+      "schedulePrecisionCounts": {
+        "month": 89,
+        "unknown": 12,
+        "rolling": 9
+      }
+    },
+    {
+      "sheet": "지방정부",
+      "rows": 427,
+      "columns": 12,
+      "rowClasses": {
+        "header": 2,
+        "section": 8,
+        "numbered": 412,
+        "announcement_candidates": 406,
+        "no_recruit_gray_corroborated": 11,
+        "announcement_continuation": 5
+      },
+      "ordinalResetRows": [
+        102,
+        217,
+        252,
+        355,
+        359,
+        402,
+        420
+      ],
+      "sections": {
+        "◇ 예비창업자 발굴 및 창업문화 확산 (97건)": 97,
+        "◇ 단계별 창업기업 성장 지원 (108건)": 109,
+        "◇ 기술기반 창업촉진 및 스케일업 촉진 (34건)": 34,
+        "◇ 지역창업 활성화 (102건)": 102,
+        "◇ 재도전 및 재창업 촉진 (3건)": 3,
+        "◇ 대상·분야별 특화창업 활성화 (42건)": 42,
+        "◇ 창업기업 글로벌 진출 촉진 (17건)": 17,
+        "◇ 금융 지원(자금, 보증 등) 및 R&D (8건)": 8
+      },
+      "mergedRanges": [
+        "A101:L101",
+        "A116:A118",
+        "A210:A213",
+        "A216:L216",
+        "A251:L251",
+        "A354:L354",
+        "A358:L358",
+        "A3:L3",
+        "A401:L401",
+        "A419:L419",
+        "B116:B118",
+        "B210:B213",
+        "C116:C118",
+        "C210:C213",
+        "E210:E213",
+        "F210:F213",
+        "G116:G118",
+        "G210:G213",
+        "H210:H213",
+        "I116:I118",
+        "J116:J118",
+        "J210:J213",
+        "K116:K118",
+        "K210:K213",
+        "L116:L118",
+        "L210:L213"
+      ],
+      "sourceCellBudgetSumsKrw": {
+        "recruitment": 132269300000,
+        "total": 181953500000
+      },
+      "budgetKindCounts": {
+        "recruitment": {
+          "zero": 68,
+          "amount": 330,
+          "unknown": 16
+        },
+        "total": {
+          "amount": 406,
+          "non_budget": 5,
+          "unknown": 3
+        }
+      },
+      "schedulePrecisionCounts": {
+        "month": 320,
+        "rolling": 59,
+        "date": 2,
+        "unknown": 36
+      }
+    }
+  ]
+}
