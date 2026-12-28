@@ -44,7 +44,7 @@ agent-browser eval에 셸 redirection/heredoc을 결합한 일부 호출은 sock
 
 ## 종료와 복구
 
-**G0 BLOCKED_PENDING_REVIEW**, 사용자승인NULL. [종료보고](phase0_report.md)의 7blocker와 정책결정/보류범위를 검토해야 한다. 원본을 보존하고 파생파일은 스크립트로 재생성 가능하며 앱/운영DB/외부배포는 없다. GitHub 전달은 별도 사용자승인에 따라 기능브랜치에서 수행한다.
+**G0 BLOCKED_PENDING_REVIEW**, 사용자승인NULL. [종료보고](phase0_report.md)의 7blocker와 정책결정/보류범위를 검토해야 한다. 원본을 보존하고 파생파일은 스크립트로 재생성 가능하며 앱/운영DB/외부배포는 없다. GitHub 산출물 커밋38f8543 push와 원격해시 확인은 별도 사용자승인에 따라 기능브랜치에서 완료했다.
 
 원본 DOCX 파일명이 NFD Unicode로 저장되어 있다. 원문 바이트/위치를 보존한다. 이 저장소는 core.precomposeunicode=true로 Git에 NFC 경로를 기록하므로 manifest와 README는 NFC 참조를 유지한다. Linux 체크아웃에서도 Git에 기록된 이름을 기준으로 사용한다. [계약검증](evidence/contract_checks.json)의 unicodeNfdPaths에 실제 경로를 기록했다.
 

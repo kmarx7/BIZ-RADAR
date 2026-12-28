@@ -4,9 +4,18 @@
   "user_authorized_push": true,
   "feature_branch_policy": true,
   "initial_remote_refs": [],
-  "status": "PREPARED_NOT_YET_PUSHED",
+  "status": "ARTIFACT_COMMIT_PUSHED_AND_REMOTE_VERIFIED",
   "force_push": false,
   "merge": false,
   "deployment": false,
-  "phase1_authorized": false
+  "phase1_authorized": false,
+  "verifiedArtifactCommit": "38f85439890c7a32ed9e932848246b935a1c6e1b",
+  "pushExitCode": 0,
+  "remoteVerifiedRef": "refs/heads/phase0/reconciliation-design",
+  "remoteVerifiedHash": "38f85439890c7a32ed9e932848246b935a1c6e1b",
+  "verifiedAt": "2026-12-28T14:08:29.150655+00:00",
+  "workingTreeCleanAfterArtifactPush": true,
+  "sourceManifestPathsExactlyMatchGitIndex": true,
+  "stagedDiffCheckExitCode": 0,
+  "receiptNote": "This receipt is committed after the verified artifact commit; final receipt commit is separately pushed and checked."
 }
